@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow - arXiv 2612.02347 论文总结">
+    <title>Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.02347<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-01</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Venkataraman Natarajan Iyer</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.02347">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.02347">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>MeanFlow learns the average velocity of a flow over a time interval, which lets a generative model cross the interval in one network evaluation. The average is only the zeroth temporal moment of the velocity: two intervals can share it while the velocity inside behaves very differently, and that behaviour decides whether a single jump is accurate. This matters most for planning and control policies, such as robot policies, whose outputs act on the physical world. We define normalized temporal moments of the velocity and show that each satisfies a closed identity, $(t-r)D_t u_k = v-(k+1)u_k$, which reduces to the MeanFlow identity at $k=0$ and is trained with the same single Jacobian-vector product. In the shifted-Legendre basis the identities form a triangular system in which the MeanFlow velocity is the zeroth Legendre coefficient of the velocity history, the quantity tracked by the HiPPO-LegS memory. The coefficients give a bounded spectral energy ratio $ρ_K$, the share of the velocity&#39;s energy over the interval that its average does not explain. On MNIST, where the model&#39;s own ODE gives a ground truth for every interval, $ρ_2$ computed from that ground truth has a partial rank correlation of +0.83 with the one-step error. Learned as extra network heads, at no extra cost, it remains positively correlated (+0.47), a signal of where a single jump is likely to fail; a simpler naive moment deviation does equally well on this model.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.02347" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
