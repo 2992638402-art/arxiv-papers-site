@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct - arXiv 2612.03912 论文总结">
+    <title>When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.03912<br><strong>分类:</strong> cs.CL, cs.LG<br><strong>发布时间:</strong> 2026-12-02</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Abbas Sani</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.03912">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.03912">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Direct Preference Optimization (DPO) is a default post-training recipe, but its effect on mathematical reasoning is unclear, and reports of an &quot;alignment tax&quot; rarely separate the optimization method from the preference data. We run a controlled ablation on Llama-3.2-3B-Instruct (4-bit QLoRA) that holds the model, LoRA configuration, DPO hyperparameters, preference-set size (500 pairs) and evaluation fixed, and varies only the preference source: general chat preferences from UltraFeedback (Condition A) versus correct-vs-incorrect chains of thought sampled from the model itself on GSM8K training problems (Condition B). On 500 GSM8K test problems, with three seeds per condition and pre-specified tests (exact McNemar, Bonferroni-adjusted pooled McNemar, paired bootstrap), neither condition changes accuracy: mean differences from the 68.4% baseline are -0.3 pp (A, pooled p = 0.40) and -0.7 pp (B, p = 0.35), and every per-seed 95% CI includes zero. The training logs qualify this null. After 63 optimizer steps the final DPO loss is within 0.009 nats of ln 2 and late-training reward accuracy is 0.46-0.62 in every run, so neither model learned to reliably separate its preference pairs. The conditions still differ behaviourally: Condition A leaves 81% of greedy responses byte-identical to baseline, while Condition B changes 59% of them, with rescues and breaks roughly cancelling. Mean per-token KL divergence from the base model is indistinguishable between conditions (about 2.4e-4 nats). We conclude that this budget sits in an under-optimized regime in which a null result cannot distinguish an absent reasoning signal from an unlearned one, and we release code, preference data and per-problem outputs to support larger-budget follow-ups.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.03912" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

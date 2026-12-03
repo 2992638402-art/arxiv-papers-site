@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "papers": [
+    {
+      "id": "2612.01376v1",
+      "title": "CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning &amp; Shared World Modeling",
+      "summary": "Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording human participants is hard to scale, and scripted bots do not capture human behavior. We introduce CounterStrike-25K, a dataset of ~25,000 player-view hours of professional Counter-Strike 2 gameplay across ~7,000 matches and ~130,000 rounds. The dataset includes ~1,250 hours of synchronized gameplay with all ten first-person views available simultaneously (~3,250 hours with at least two views), paired with audio, replay-derived controls, game state and events, plus player and weapon segmentation masks, camera parameters and bounding boxes, as well as ground-truth depth and 3D poses for selected subsets. We release the dataset and its rendering pipeline to support multi-agent imitation learning and shared-world modeling.",
+      "authors": [
+        "Anirudhh Ramesh"
+      ],
+      "published": "2026-12-01T09:31:31Z",
+      "updated": "2026-12-01T09:31:31Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.01376v1.pdf",
+      "category": "multimodal"
+    },
+    {
+      "id": "2612.00471v1",
+      "title": "TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning",
+      "summary": "We study whether cooperative multi-agent reinforcement learning (MARL) policies can be decomposed into named, reusable compositional primitives, and whether such a decomposition can be made interpretable at deployment. We introduce \\TERIM, a multi-head cooperative MARL architecture in which $K=4$ specialist policy decoders are bootstrapped through a reward-shaped curriculum and then dynamically composed by a hierarchical selector, with the active head recorded at each timestep. Each specialist is named by construction, the composition trace is discrete and human-readable, and the trained policy is structurally amenable to inspection by a general-purpose language model. On SMACv2 Protoss 5v5, the full model had a higher mean win rate than the no-curriculum and shared-decoder variants in a 12-condition ablation suite, with substantial variation across seeds. A MAPPO baseline trained with the same interaction budget reaches $0.463\\pm0.057$ versus $0.433\\pm0.074$ for \\TERIM{}, under the same interaction budget. The three-seed comparison does not establish performance equivalence or a reliable difference. Forced-head behavioral diagnostics indicate that the learned specialists retain spatial and targeting signatures partially aligned with their intended behaviors. An LLM-mediated case study illustrates how the recorded routing decisions can be inspected alongside actions and positions in ten episodes from one checkpoint. Code and seed-level results for the ablation study are available at https://github.com/koezgen/terim",
+      "authors": [
+        "Kanat Ozgen"
+      ],
+      "published": "2026-11-30T22:29:15Z",
+      "updated": "2026-11-30T22:29:15Z",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.00471v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.04258v1",
+      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "summary": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast CPU first-stage model catch novel faults from day one while keeping investigator calls low. We present Superlog Photon 1.0 (Photon), a CPU-first log anomaly detection model built for this two-stage triage loop on unseen systems with no offline warm-up. Photon pairs a compact 33.4M-parameter text encoder for zero-shot scoring with lightweight online adaptation from investigator feedback and simple window-level signals. Evaluated online from the first log line across 29.7 million log lines from four unseen systems (BGL, Liberty, Spirit, Thunderbird), with each model trained only on the other three, Photon achieves 0.9894 Mean F1 (0.9871 +/- 0.0018 across 3 seeds), 0.9813 Mean Recall, and 0.23% mean window false discovery rate, at 0.068-0.103 ms per 100-line window on a single CPU core (10x-85x faster than LSTM/MoE baselines). Versus escalating every unseen template to an investigator, Photon cuts calls 39.5x (6,011 to 152, filtering 98.3% of benign templates); versus Claude Opus with verdict caching, it matches F1 (0.9894 vs. 0.9893) with 3.65x fewer investigator calls and 65,700x lower steady-state per-window latency. On identical chronological 50/50 splits, Photon reaches 0.9809 Mean F1 (0.63% FDR) at a 1% query budget and 0.9824 at 2%, outperforming reproduced LogMoE (0.4747 at 1%) and LogAction (0.8568 at 2%), and achieves 0.9800 F1 (0.20% FDR) on the LogAction 20-line BGL split.",
+      "authors": [
+        "Arseniy Shishaev",
+        "Nicolò Magnante"
+      ],
+      "published": "2026-12-02T18:02:05Z",
+      "updated": "2026-12-02T18:02:05Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.04258v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.03780v1",
+      "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "summary": "Autonomous multi-agent debate offers a scalable way to harness the interplay between collective and individual intelligence, however, its effectiveness mainly relies on when to terminate. Existing fixed-round, judge-based, and consensus-based methods overlook problem difficulty, incur additional cost and bias, or mistake agreement for meaningful convergence. In particular, interactive hallucination such as sycophancy and conformity may suppress informative dissent and drive isolated agent toward an erroneous majority, producing false consensus. To address these challenges, we propose Dissent, an evidence-grounded adaptive debate paradigm that preserves useful dissent through process control until further interaction provides no new information. Specifically, Dissent grounds debate in explicit evidence and citation chains, steers isolated agents to preserve independent judgment, and terminates at evidence saturation. Experiments across three tasks show that Dissent outperforms conventional termination methods. Our analyses further demonstrate that our method mitigates premature false consensus and hallucination propagation during social interaction, thereby improving multi-round debate dynamics.",
+      "authors": [
+        "Chuyi Kong",
+        "Wenya Xie",
+        "Yiming Wu",
+        "Wei Gao",
+        "Jing Ma"
+      ],
+      "published": "2026-12-02T13:01:13Z",
+      "updated": "2026-12-02T13:01:13Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.03780v1.pdf",
+      "category": "multimodal"
+    },
+    {
+      "id": "2612.02884v1",
+      "title": "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program",
+      "summary": "Organizations train \"AI champions\" expecting their tools to spread across routine work, yet uptake stalls. We ask where spread stalls from tool creation to colleague execution, and what bounds such experiments. In AI-Champ-MAS -- an LLM simulation inspired by a South Korean public-sector AI champion program, with no real-program data or policy evaluation -- employees in three agencies and two external alumni handle verified tasks. Each agent chooses whether to work manually, write and test Python tools, publish to catalogues, message peers, or adopt peer code, unrewarded. Because agents already code as novices, training's skill gains lie outside the model. Across an exploratory study and two prespecified high-workload tests (the second giving alumni queues and adding a workshop, hub-leader role, and metadata exchanges without protected diffusion time or incentives), spread stalled upstream at building own-agency tools and direct handover, not refusal -- a hypothesis about human organizations, not a finding. Exploratory reuse was zero without direct handover; colleague reuse of champion-built tools stayed rare and inconclusive (not evidence of no effect), with exchange attendance below benchmarks and zero cross-agency reach to non-champions. The sole significant rise, cross-agency reuse, ran descriptively through alumnus tools attached to guest lectures, an inherited, partly prompted channel. Logged rationales show working champion tools mostly stopped at passive listings, non-reused deliveries arrived late, and training time was not durably recovered over $48$ periods in most matched pairs. We codify six design boundaries and fix four field hypotheses (handover, authoring, training cost, evaluation horizon) with survey indicators before data collection.",
+      "authors": [
+        "Wooyoung Kim",
+        "Jui Park",
+        "Hosang Shin"
+      ],
+      "published": "2026-12-01T23:15:03Z",
+      "updated": "2026-12-01T23:15:03Z",
+      "categories": [
+        "cs.CY",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.02884v1.pdf",
+      "category": "other"
+    }
+  ],
+  "ids": [
+    "2612.01376v1",
+    "2612.00471v1",
+    "2612.04258v1",
+    "2612.03780v1",
+    "2612.02884v1"
+  ]
+}
