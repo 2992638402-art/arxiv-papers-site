@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts - arXiv 2612.06147 论文总结">
+    <title>LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.06147<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-03</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Bofang Jia, Runxu He, Xinyang Song, Fengyin Ke, Jingbo Gao, Qi Zhang, Wei Xiao, Zhenyu Wu, Haichao Liu, Haoqian Wang, Shizhe Zhang, Jingsong Liang, Yingqi Zheng, Peizhi Tang, Minghui Lin, Yuquan Xue, Xiaofeng Wang, Zheng Zhu, Wanhua Li, Ziwei Wang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.06147">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.06147">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>A deployed generalist robot policy continually produces rollouts that can be used to improve its performance. The key question is how to train on these rollouts when they mix successes and failures. Imitating only the successful rollouts gives limited gain because they reflect behavior the policy already performs, whereas failed rollouts reveal where the policy still needs to improve. Existing post-training methods typically use the failures through learned value models or quality scores, yet these estimates are noisy and judge each rollout in isolation. We introduce LoopEngine, a recursive post-training framework that efficiently improves a generalist policy from both its successful and failed rollouts using only binary task results. LoopEngine first imitates successful rollouts and then learns from failed rollouts by comparing each task result with those of the other rollouts in its group. This comparison also includes the previous round, so it can still give feedback when all current results are identical. The updated policy is redeployed to collect the next round. We evaluate LoopEngine across simulation benchmarks and real-world settings, where it consistently improves policy performance and enables effective post-training across both single-task and multitask manipulation settings.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.06147" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
