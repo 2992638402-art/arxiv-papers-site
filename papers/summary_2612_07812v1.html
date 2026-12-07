@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies - arXiv 2612.07812 论文总结">
+    <title>Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.07812<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-04</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Xuefeng Jiang, Zibin Geng, Yuan Ma, Jia Li, Peijin Jia, Sheng Sun, Wenke Huang, Guoping Pan, Yi Cheng, Yuheng Wang, Liujiang Yan, Ke Wang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.07812">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.07812">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D geometric perception tasks, yet its quadratic global attention overhead hinders efficient inference especially for long sequences. Most of existing training-free methods mitigate this concern by pruning or merging image patch tokens, inevitably losing dense spatial cues and also overlooking the role of pretrained register tokens. Through a fine-grained layer-wise analysis, we unveil a critical insight: The pretrained register tokens of VGGT inherently serve as compact cross-frame proxies, enabling inter-frame information aggregation without dense patch-to-patch interactions. Motivated by this finding, we present VGGT-R, a training-free framework that repurposes register tokens to reduce the global attention overhead of VGGT while preserving its geometric performance. We split the network into an early geometric front-end and a geometric back-end with two tailored strategies. The front-end adopts restricted attention to route cross-frame communication solely via registers, eliminating patch-to-patch interactions and cutting attention computation by about 99%; the back-end uses register-guided token selection to pick informative patch keys and values, retaining all queries and spatial cues for dense prediction. Without explicit token pruning or merging, VGGT-R remains competitive performance against its counterparts over comprehensive geometric tasks across multiple datasets. Specifically, on 7-Scenes, it improves depth estimation and point-cloud reconstruction metrics by up to 16.7% and 28.1%, and also achieves a 3.2x speedup over VGGT given 1,000 input frames. Our code is released at: <a href="https://gezbww.github.io/VGGT-R/">https://gezbww.github.io/VGGT-R/</a>.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.07812" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
