@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4 - arXiv 2612.10752 论文总结">
+    <title>Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4 | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.10752<br><strong>分类:</strong> cs.LG, cs.LO, cs.NE<br><strong>发布时间:</strong> 2026-12-04</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Volkan Dagli, Zerrin Dagli, Daghan Dagli</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.10752">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.10752">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed $Θ= (c_x, c_y, s)$ over a canonical Quadro ($2\times 2$) sampling aperture resolves XOR, XNOR, and all 16/16 two-input Boolean functions with zero parameterized hidden layers and zero stored synaptic weight matrices. Using exact dyadic rational arithmetic in $\mathbb{Q}[i]$ ($H=7$, $R=2$, denominator $64$), our zero-dependency Lean 4 artifact (XorBoundaryProof.lean, Lean 4.21.0) machine-checks 27 theorems with zero sorry, zero warnings, zero custom axioms, and zero trustCompiler reliance, certifying both the 1969 affine obstruction (over $\mathbb{Z}^4$ and $\mathbb{Q}^4$) and constructive 3-scalar witnesses for all 16/16 Boolean gates under one globally fixed boundedness predicate ($ψ_7 = 8$, 0 stored threshold bytes; 3 B int8, 12 B float32, 24 B float64). Across 30 Monte Carlo noise batches (12,000 samples/level), a genuine 8-byte SplitMix64 seed on raw float64 bits collapses to 49.50% at $σ=10^{-12}$ (49.87% at $σ=0.15$) and the optimal max-margin affine perceptron ($x_1+x_2&gt;-1$) stays capped at 75.00% / 74.80% / 73.17%, whereas our smooth $R=256$ Quadro neuron (16 B float32 w/$τ$) holds 95.49%, 91.61%, and 86.55% at $σ=0.15, 0.25, 0.35$ (30/30 paired wins, $p_{\mathrm{Bonf}} \le 1.03\times 10^{-5}$). Global scans of 100,000 seeds confirm positive-measure abundance (0.646% log-uniform; 0.209% linear-uniform).</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.10752" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

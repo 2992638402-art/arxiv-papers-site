@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="lightRF: Accelerating Random Forests with Continuous Optimization - arXiv 2612.10101 论文总结">
+    <title>lightRF: Accelerating Random Forests with Continuous Optimization | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>lightRF: Accelerating Random Forests with Continuous Optimization</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.10101<br><strong>分类:</strong> stat.ML, cs.LG, stat.ME<br><strong>发布时间:</strong> 2026-12-06</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Shreyas Swaminathan, Sumanta Basu</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.10101">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.10101">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Random forests (RF) are among the most popular off-the-shelf machine learning algorithms for tabular data, with wide applications in fields such as neuroscience and finance. However, they can be computationally expensive for massive datasets. Existing works such as ranger have improved the speed of RF by compactly representing the data, but its advantage remains somewhat limited to cases where the features have low cardinality. For RF with high cardinality and continuous features, the computational bottleneck remains an open problem. Building on a premise that the split criterion for classification and regression trees (CART) can be approximated well by a smooth function for very large data sets, we propose lightRF, an algorithm that replaces the exhaustive search by a fast gradient descent optimization for large nodes. Our core premise of local smoothness of CART split criterion in massive data enables integrating ideas from optimization literature into building fast RF and may be applicable to other tree ensembles such as gradient boosting. We provide a statistical guarantee for an asymptotic version of our algorithm by observing that optimizing the CART split criterion is equivalent to estimating a single change point in mean using a cumulative sum (CUSUM) statistic. We show that the split fraction found by this search for a given node and feature is a consistent estimator of the true change fraction and that in large samples its normalized gain approaches that of exhaustive search used in CART. We compare lightRF against ranger and randomForest for classification and regression tasks on both synthetic and OpenML data sets, showing 45-82% and 64-98% reduction in runtime relative to ranger and randomForest, respectively, with broadly comparable aggregate predictive performance. Our implementation is open-sourced at <a href="https://github.com/skswaminathan/lightRF/">https://github.com/skswaminathan/lightRF/</a>.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.10101" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
