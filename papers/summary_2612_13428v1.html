@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Improving Hybrid Attention for Efficient Autoregressive Video Generation - arXiv 2612.13428 论文总结">
+    <title>Improving Hybrid Attention for Efficient Autoregressive Video Generation | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Improving Hybrid Attention for Efficient Autoregressive Video Generation</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.13428<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-08</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Liuzhou Zhang, Disen Lan, Harold Haodong Chen, Yuanlei Wang, Jingwen Wu, Kexu Cheng, Zhenhao Zhang, Haoqin Hong, Xinye Li, Harry Yang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.13428">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.13428">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (\textbf{i}) aligning compact memory updates with chunk-wise generation, and (\textbf{ii}) selecting which layers to replace without compounding errors across depth. We propose \textbf{Video Hybrid Attention (VHA)}, which pairs an overlapping local softmax window with joint multi-frame memory updates. Rather than updating memory frame by frame, VHA constrains a shared-prior state jointly across correlated outgoing frames via a single linear solve, removing sequential write-order dependence while preserving temporal position. To select replacement layers under an exact budget, we introduce \textbf{Discrete Layer Selection (DLS)}, which optimizes discrete layer sets through full-network feature alignment to capture cross-layer interactions rather than scoring layers in isolation. Combined with three-stage distillation, VHA and DLS preserve teacher quality at 50% replacement on VBench Short and Long, while a nominal 75% budget achieves a 2.14$\times$ speedup and 51.7% peak memory reduction at 921 frames alongside a 4.19$\times$ faster layer selection.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.13428" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
