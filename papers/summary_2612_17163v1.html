@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events - arXiv 2612.17163 论文总结">
+    <title>TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.17163<br><strong>分类:</strong> cs.RO, cs.CV<br><strong>发布时间:</strong> 2026-12-10</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Zijian Wu, Mazeyu Ji, Yuelei Li, Xinglei Yu, Qiming Qiu, Zhongyuan Bao, Shengzhe Gan, Haowen Gong, Xun Cao, Hao Zhu, Fangneng Zhan</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.17163">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.17163">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Robotic reward models replace task-specific hand-crafted rewards by estimating manipulation progress from observations, providing dense feedback for reinforcement learning, trajectory ranking, demonstration filtering, and failure detection. However, existing vision-language reward models typically train on coarse temporal or terminal labels that leave intermediate physical interactions unsupervised, causing RGB-only estimators to conflate elapsed arm motion with genuine goal progress and miss low-motion contact milestones. We present TouchMeter, an event-aware reward model that grounds instruction-conditioned task progress in physical interaction events. We curate 3.84M manipulation records with structured video descriptions, 1.50M event-indexed records, and 5.3M multimodal pretraining windows, extracting interaction keyframes from optical tactile changes when available and normalized gripper transitions otherwise. Through modality-subset pretraining over visual, tactile, and gripper-state streams, our Tactile Bridge Encoder (TBE) captures fine contact physics with touch while preserving an interaction-grounded visual branch for RGB-only inference. Built on a 4B multimodal backbone, TouchMeter fuses frozen TBE tokens with visual history to jointly predict task progress, interaction keyframes, and next-event countdowns. Frozen TBE leads all five tactile perception metrics and UniVTAC policy transfer; under RGB-only inference, TouchMeter attains 0.95 OOD VOC-last and 0.74 OOD Kendall&#39;s $τ_a$ on RBM-EVAL and 90.77% Top-1 accuracy on language-video matching, while optical tactile cues yield 3.0-3.8x stronger low-motion grasp gains and consistent offline and online policy improvements on LIBERO and UniVTAC. We will release our models, code, and datasets to support future contact-aware robotic reward modeling.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.17163" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

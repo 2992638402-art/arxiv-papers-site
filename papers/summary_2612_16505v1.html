@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction - arXiv 2612.16505 论文总结">
+    <title>Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.16505<br><strong>分类:</strong> physics.comp-ph, cs.LG, physics.flu-dyn, physics.geo-ph, stat.ML<br><strong>发布时间:</strong> 2026-12-10</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Leonard Lupin-Jimenez, Tao Sato-Perry, Anish Sambamurthy, Ashesh Chattopadhyay</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.16505">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.16505">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Generative models are increasingly used as surrogate emulators for turbulent flows, but they struggle to reconstruct small-scale, high-wavenumber features, violating the physical spectral properties in these systems. For diffusion generative models, we theoretically explain this spectral bias for 2-D Navier-Stokes turbulence. Decomposing the noised power spectrum of a Denoising Diffusion Probabilistic Model (DDPM) into signal and noise contributions gives a wavenumber- and time-resolved signal-to-noise ratio (SNR). From this we define the $k$-crossover wavenumber $k_c(τ)$, the scale at which signal and noise contribute equal power at diffusion step $τ$. The trained models reconstruct wavenumbers in the order $k_c(τ)$ traverses them, and at a fixed wavenumber in the enstrophy-cascade range, a scheduler that reconstructs $k_c(τ)$ more quickly results in a higher reconstruction error. We test these predictions on a sweep of 28 DDPMs spanning seven forcings and four power-law scheduler exponents. The empirical $k_c(τ)$ tracks the analytical prediction to within a few wavenumbers. The reverse diffusion process recovers spectral bands in the predicted time-reversed order, and the final-step normalized spectral error increases as you move to higher spectral modes above the forcing wavenumber. At fixed wavenumber in the inertial range, a band that receives more reverse steps under a gentler scheduler tends to have a lower error relative to a linear reference reconstruction, although within a single schedule the dependence of the error on the step count is weak. Scale-local kurtosis shows that spectral accuracy does not necessarily extend to fourth-order statistics. We also introduce a method to invert the crossover condition that gives a scheduler construction whose per-band budget matches a target spectrum.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.16505" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
