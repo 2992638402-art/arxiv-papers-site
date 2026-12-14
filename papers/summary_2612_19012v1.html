@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition - arXiv 2612.19012 论文总结">
+    <title>FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.19012<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-11</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.19012">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.19012">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.19012" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
