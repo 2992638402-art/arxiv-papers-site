@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model - arXiv 2612.22012 论文总结">
+    <title>Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.22012<br><strong>分类:</strong> cs.LG, stat.ME, stat.ML<br><strong>发布时间:</strong> 2026-12-14</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Andrija Petrović, Vasilije Todorović, Andreja Andrejić, Miloš Milićević, Emilija Stevanović</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.22012">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.22012">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Tabular foundation models predict p(y|x), but questions about tables are often interventional. We ask what interventional training adds to such a model. We add 1.2M zero-initialised parameters for intervention state, experimental-row flags and column labels to TabPFN-3.5, and train all weights for one million steps on a prior over structural causal models with paired factual and intervened units. The same weights can thus be compared with their exact starting point, used as a plain S-learner, or queried with do(.); prediction-only controls probe the role of the prior. We compare with fourteen baselines and with simple estimators given the same side information, on synthetic, semi-synthetic and physical benchmarks, two built after the model was final. The trained model (IPFN) estimates effects markedly better than its starting point on six of eight Do-PFN benchmark families, more so where covariate overlap fails, and better than classical and most amortised estimators. Most of the gain sits in the weights: used as a plain S-learner, they match or beat the do-query on six families. But we designed our prior while inspecting this benchmark; on held-out studies from our own prior the gain is small. The query matters where conditioning and intervening differ. On a blind physical system it reports about half the spurious effect the baselines report, but for the same reason it shrinks real randomised effects; overall it does no better there than halving the S-learner estimate. On a second physical system it does tell causes from non-causes. With few treated units (Lalonde) it behaves like an S-learner and trails T-learners. Side information matters most: 150 flagged experimental rows cut the error under hidden confounding from 0.46 to 0.13, but simple estimators given the same flag do as well or better. Ordinary prediction costs about 4% in pinball loss. Code and weights are released.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.22012" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

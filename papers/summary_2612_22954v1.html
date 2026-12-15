@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs - arXiv 2612.22954 论文总结">
+    <title>Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Don&#39;t Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.22954<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-14</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Wenxuan Hu, Zhiguo Zeng</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.22954">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.22954">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy&#39;s state and images into the training frame, maps its actions back through the robot&#39;s kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO&#39;s pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness&#39;s scenes, a two-call harness on the interface solves 10 of a step-by-step planner&#39;s 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.22954" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

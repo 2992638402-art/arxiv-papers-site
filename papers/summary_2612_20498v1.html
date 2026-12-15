@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Periodic Refresh of Direct Feedback in Dense Neural Networks - arXiv 2612.20498 论文总结">
+    <title>Periodic Refresh of Direct Feedback in Dense Neural Networks | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Periodic Refresh of Direct Feedback in Dense Neural Networks</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.20498<br><strong>分类:</strong> cs.LG, cs.NE<br><strong>发布时间:</strong> 2026-12-13</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Xingcheng Fu, Xianjun Chen, Zhihao Li</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.20498">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.20498">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>How often should a dense network recompute the map from its output error to each hidden layer? DenseLocalNetwork periodically constructs these maps from the current weights and the mean activation derivatives of a minibatch. Between refreshes, every hidden layer projects the same output residual through its cached map. We separate the errors due to sharing a map across examples, reusing it over time, and normalizing it. For one hidden layer, refreshing an unnormalized map at every step exactly recovers the backpropagation direction for the same loss. A comparison with the Local Pheromone Network separates feedback accuracy from synapse selection. We give an example in which exact feedback still disrupts a previously learned prediction. Across six small single-threaded CPU benchmarks, momentum SGD took 1.10 to 1.62 times as long per step as direct feedback with a 16-step refresh interval. Five configurations had identical leading matrix operation counts for both methods. At approximately equal training time, mean accuracy over three seeds was 95.76% on downsampled MNIST versus 94.81% for the best recorded backpropagation variant. The corresponding gap on CIFAR-100 with fixed features was +0.03 percentage points with one hidden layer and -0.35 with three. These results identify a practical trade-off between update frequency and accuracy in small dense models.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.20498" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

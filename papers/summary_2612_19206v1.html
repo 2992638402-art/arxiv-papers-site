@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spike-driven Drifting Model for Image Generation - arXiv 2612.19206 论文总结">
+    <title>Spike-driven Drifting Model for Image Generation | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Spike-driven Drifting Model for Image Generation</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.19206<br><strong>分类:</strong> cs.CV, cs.NE<br><strong>发布时间:</strong> 2026-12-11</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Wenjie Wei, Zijian Zhou, Yu Liang, Qinru Yang, Malu Zhang, Haizhou Li</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.19206">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.19206">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Spiking neural networks (SNNs) offer a promising paradigm for energy-efficient image generation through binary spikes and event-driven computation. Recent studies have advanced SNNs&#39; generative capabilities through diffusion modeling. However, these models rely on iterative denoising, with each iteration requiring a full network evaluation over multiple internal spiking time steps. This repeated computation incurs substantial inference costs. In this paper, we propose Spike-Drift, the first spike-driven drifting model for direct image generation. Specifically, we first construct a baseline that combines a diffusion transformer-based spiking image generator with a feature-space drifting objective. This baseline maps random noise directly to images in a single forward pass. However, we identify it suffers from an update prediction mismatch: parameter updates predicted to bring generated features closer to the drifting target may instead move them farther away, hindering effective training. To address this mismatch, we propose spike change calibration (SCC), which computes a correction matrix online using changes in input currents and output spikes across parameter updates. SCC calibrates predicted spike changes against actual changes and applies the same correction to modulate gradients during subsequent backpropagation. Experiments across multiple datasets demonstrate the effectiveness of Spike-Drift with SCC. On CelebA, our generator achieves an FID of 14.81 with 5.93M parameters, reducing FID by 23.5% and network evaluations from 1,000 to one compared with an advanced spiking diffusion method. These results position Spike-Drift as a promising step toward energy-efficient generative modeling on resource-constrained devices.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.19206" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
