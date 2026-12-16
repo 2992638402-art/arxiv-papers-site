@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation - arXiv 2612.24408 论文总结">
+    <title>Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.24408<br><strong>分类:</strong> stat.ML, cs.LG, math.OC<br><strong>发布时间:</strong> 2026-12-15</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Killian Guillaume, Julien Chhor</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.24408">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.24408">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Modern overparameterized models interpolate their training data, a regime known to accelerate first-order SGD. We study mini-batch zeroth-order SGD (ZO-SGD) under interpolation, with two-point estimators that give each sampled component its own random direction, and measure cost in function evaluations (NFE). With constant step sizes, ZO-SGD converges at an $\mathcal{O}(d/k)$ rate for smooth convex objectives and linearly for strongly convex and Polyak-Lojasiewicz (PL) objectives, matching first-order interpolation rates up to a factor $d$. For strongly convex and PL objectives, our NFE guarantees depend on the batch size $m$, up to a constant factor, only through $DL_{\mathrm{ES}} + (m-1)B$, where $D = Θ(d)$ and $L_{\mathrm{ES}}$ is an expected-smoothness constant. When $L_{\mathrm{ES}} \le nL$, which holds for convex components, this yields a critical batch size $m_{\mathrm{crit}} = DL_{\mathrm{ES}}/B$, below which the guaranteed NFE barely depends on $m$ and above which it grows linearly. The single-sample choice $m = 1$ is a safe default: its guarantee is within a factor $1+(4d)^{-1}+\mathcal{O}(d^{-2})$ of that of the best batch size, and within $d/(d-1)$ when $L_{\mathrm{ES}} &gt; nL$, whereas that of the full batch can be $1+Θ(n/m_{\mathrm{crit}})$ times worse, a penalty that a worst-case lower bound shows to be intrinsic to constant-step ZO-SGD, up to a constant factor, in the strongly convex case. Without interpolation, the guarantee of $m = 1$ stays within a factor $d/(d-1)$ of that of the best batch size in the strongly convex case. We also show that sharing a single direction across the mini-batch, as in MeZO, divides the critical batch size of our guarantees by $D$. Experiments on synthetic problems, including a non-convex PL objective, are consistent with these predictions.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.24408" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

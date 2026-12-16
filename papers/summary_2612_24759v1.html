@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FROG: A Field Report on Odometer &amp; Gyroscope Odometry for Automotive Applications - arXiv 2612.24759 论文总结">
+    <title>FROG: A Field Report on Odometer &amp; Gyroscope Odometry for Automotive Applications | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>FROG: A Field Report on Odometer &amp; Gyroscope Odometry for Automotive Applications</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.24759<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-15</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Cedric Le Gentil, Katya M. Papais, Daniil Lisus, Stefan Leutenegger, Timothy D. Barfoot</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.24759">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.24759">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Wheel odometry has long been described as inaccurate and unreliable. In this field report, we factually analyze the performance of one of the simplest wheel-based state estimation approaches for autonomous driving: Odometer-Gyroscope (OG) odometry. It integrates the forward displacement measured by a single encoder on a fixed-orientation wheel and the angular velocities of a three-axis gyroscope to estimate SE(3) trajectories. Using more than 1000km of automotive data, we show that, given a simple calibration, the OG odometry reaches an average relative translation error of 0.39%, outperforming several state-of-the-art lidar(-inertial) odometry frameworks for a negligible computational cost. The calibration remains valid across environments and years, and low-cost MEMS gyroscopes only slightly degrade the accuracy compared to the results obtained with a high-end gyroscope, provided that the biases are estimated whenever the vehicle stops. While odometry is an important building block of any navigation stack, it is not the end goal: most applications require the vehicle to be localized within a map known a priori. Accordingly, we integrate OG odometry into two lidar localization pipelines and show that it can replace lidar odometry, both for localization and for map building, while maintaining centimetre-level accuracy. Finally, we push the limits of OG odometry by purposely violating its no-slip assumption, `drifting&#39; a car on snow-covered roads. While slippage significantly degrades the odometry, the localization remains accurate as long as the map registration is performed frequently and the odometry is not used as a strong prior. To mitigate slippage, we also propose Odometer-Gyroscope-Accelerometer (OGA) odometry, a lightweight sliding-window estimator that fuses the encoder with the accelerometer through a robust loss, significantly improving the odometry under slippery conditions.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.24759" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
