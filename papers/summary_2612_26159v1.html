@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LIVoice-Simul Technical Report - arXiv 2612.26159 论文总结">
+    <title>LIVoice-Simul Technical Report | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>LIVoice-Simul Technical Report</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.26159<br><strong>分类:</strong> cs.CL, cs.MM<br><strong>发布时间:</strong> 2026-12-16</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Hao Guo, Wenqiang Liu, Zeyang Song, Haoming Li, Yangjing Zhou, Zihan Li, Zezhong Jin, Zaitian Wang, Jin Li, Aokai Hao, Junyao Yang, Zhaoyu Wang, Boyu Di, Zegao Yu, Xinyu Yang, Songqing Yang, Xiaoping Lei, Yuchen Song, Yucheng Huang, Junxuan Huang, Haiman Situ, Hao Fu, Liang Wang, Ruidong Wang, Zeng Zhao</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.26159">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.26159">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>We introduce LIVoice-Simul, an open-weight family of end-to-end streaming models for simultaneous speech-to-speech translation. The 0.6B model translates between Chinese and English, and the 4B model supports ten directions across Chinese, English, Japanese, and Korean. Both use a Thinker--Talker architecture with explicit read/write decisions. A gated bridge passes committed text and contextual states to the Talker, and a causal acoustic backend renders speech in the source speaker&#39;s voice. A five-stage training curriculum teaches the models to maintain prosody across consecutive commits. At inference time, asynchronous queues coordinate streaming generation, RelayCache bounds the 4B model&#39;s cache memory, and an adjustable write threshold controls startup latency without retraining. A translation can start promptly and still stall mid-phrase. We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL<del>60/60, and FLEURS. Its core metric, the Grammar-Aware Pause Score (GAP), measures excess silence in seconds per 100 non-whitespace characters. GAP allows longer pauses between sentences than within words. LIVoice-Simul 4B ranks first or second by GAP on 12 of 13 subsets and achieves the lowest GAP in both directions into Korean. It averages 23.17 ASR-BLEU across ten FLEURS directions and ranks first in speaker similarity and prosody preservation on ACL</del>60/60 English-to-Chinese. On RealSI, the 0.6B model delivers first audio in a median of 1.33<del>s for English-to-Chinese and 1.38</del>s for Chinese-to-English.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.26159" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

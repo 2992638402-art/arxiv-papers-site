@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters - arXiv 2612.26212 论文总结">
+    <title>Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.26212<br><strong>分类:</strong> cs.LG<br><strong>发布时间:</strong> 2026-12-16</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Deukhwan Cho, Juho Lee</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.26212">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.26212">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Predictive resampling quantifies uncertainty over a quantity of interest by recursively imputing future observations from a forecaster, thereby inducing a distribution over that quantity. However, a generic pretrained forecaster can systematically shift the quantity under its own imputations, conflating stochastic future variation with self-induced drift. We develop a coherence repair that preserves the forecaster&#39;s responses to augmented contexts and instead reweights the imputation law. At each context, we measure how each candidate imputation changes the quantity of interest and use these changes to reweight the imputation law. The same construction extends to controlling the local covariance of one-step changes. Local covariance, however, does not determine the uncertainty over an entire continuation. Directly estimating this quantity requires repeated future rollouts, while the current local covariance alone is insufficient to determine it. We therefore introduce Amortized Covariance Estimation (ACE), which predicts the finite-horizon covariance correction from current response information. At inference, ACE requires only current candidate responses and repair, avoiding future sequential rollouts while keeping the forecaster fixed. Across TabPFN and LLM forecasters, coherence repair substantially reduces self-induced drift, while ACE improves prediction of future variation beyond local covariance. Repair also preserves predictive accuracy while improving uncertainty quality, and ACE-based uncertainty estimates are comparable to explicit predictive resampling with about four rollouts at roughly 300-500 times lower inference cost per query, making repeated uncertainty quantification with frozen forecasters practical.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.26212" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

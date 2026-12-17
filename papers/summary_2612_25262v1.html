@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting - arXiv 2612.25262 论文总结">
+    <title>Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.25262<br><strong>分类:</strong> cs.NE, cs.LG, eess.SP, q-bio.NC<br><strong>发布时间:</strong> 2026-12-14</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Zihan Jin, Dongze Ye, Shawn Li, Yue Zhao, Dong Song</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.25262">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.25262">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Spike sorting assigns each spike to the neuron that fired it without knowing the number of neurons K, yet learned spike representations are developed and evaluated with K given. This misses what sorting needs, because decodable is not clusterable: with K unknown, clustering recovers a neuron only if its spikes form one dense region separated from its neighbours by a low-density gap. Holding the encoder, views, data and training schedule fixed, four self-supervised objectives differ by less than two points in linear-probe accuracy yet seventeen-fold in the number of correctly sorted neurons. We then design each component of a self-supervised representation against these requirements: (i) neuron-centred channel tokens, position augmentation and larger local views keep the spikes of a neuron connected under probe drift and low signal-to-noise ratio (SNR); (ii) a scale-only anti-collapse objective (VICReg) replaces contrastive learning, preserving the gaps between neurons instead of repelling spikes of the same neuron; and (iii) spike location, removed as a nuisance during encoding, is fused back at clustering time to separate neurons with similar waveforms. With K unknown, the representation recovers up to four times more neurons than established sorters and published learned representations. A brief unlabelled calibration on a new recording is enough for online sorting to match offline training on the full recording.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.25262" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

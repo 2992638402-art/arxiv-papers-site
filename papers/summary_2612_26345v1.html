@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beyond Token Counts: Efficient Video Encoding Across Tasks - arXiv 2612.26345 论文总结">
+    <title>Beyond Token Counts: Efficient Video Encoding Across Tasks | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Beyond Token Counts: Efficient Video Encoding Across Tasks</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.26345<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-16</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Michael Dorkenwald, Guillaume Le Moing, Chris Duvarney, Ignacio Rocco, Daniel Zoran, Mehdi S. M. Sajjadi</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.26345">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.26345">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Video encoders devote substantial computation to temporally redundant observations, but processing fewer tokens changes the features available to downstream tasks. We study token selection, feature construction, and readout training using Selective Deep Processing (SDP), a simple baseline that applies deeper encoder layers only to selected tokens. We evaluate SDP on recognition, depth estimation, tracking, and mask propagation. In a jointly pretrained recurrent model, SDP reduces estimated model FLOPs by 40%, with a drop of 0.78 percentage points in SSv2 accuracy. In frozen VideoMAE and V-JEPA encoders, halving the token count reduces modeled encoder FLOPs by 55%, with a drop of 0.2 percentage points in SSv2 accuracy when readouts are trained on retained features alone. At 75% token removal, trained attention heads predict full depth maps from retained features alone, with 9-18% higher ScanNet depth error relative to dense encoding. Reusing earlier deep features lowers depth error for attention heads trained on dense features, but this advantage over zero filling largely disappears when heads are trained on reduced features. Trained grid-based linear heads continue to benefit from reuse. With temporal reuse at the same removal budget, random and feature-change selection yield similar recognition accuracy. Random selection gives lower mean depth error with attention heads, while feature-change selection gives higher DAVIS mask propagation scores. These findings motivate evaluating token reduction together with feature construction, readout training, and downstream task requirements.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.26345" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
