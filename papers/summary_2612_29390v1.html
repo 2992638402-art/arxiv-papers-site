@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving - arXiv 2612.29390 论文总结">
+    <title>Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.29390<br><strong>分类:</strong> cs.LG, cs.DC, cs.PF<br><strong>发布时间:</strong> 2026-12-17</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Akshat Valse, Mahdi Samani, Ali Jannesari</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.29390">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.29390">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine&#39;s cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least $20.8$-$35.4\times$ where reached and uncached prefill tokens by $9.5$-$25.9\times$. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits cease and queues grow linearly. Fine post-surge cuts on SGLang localize the received-load recovery boundary to $1.0055\times$ the all-miss rate ($[0.9709, 1.0371]$), matching $1.019$ from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30/30 runs) or shedding, and a mid-overload pausing cap restored hits across A100, A40, and 4/4 TP4 32B runs, while shedding and parking yielded higher on-time goodput. Under processor sharing in the model, a pool-sized non-pausing cap $n^<em>$ eliminates collapse at all rates and stabilizes queues below a closed-form rate. Across four A100 replicas, load-aware escape routing cascaded a 400-session surge to all 4 replicas (3/3), inflating median latency $13.7\times$ and uncached prefill $7.8\times$ over per-replica caps that kept hits cluster-wide (3/3); in our $R$-replica model, pooled per-replica $n^</em>$ gating eliminates collapse at all rates.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.29390" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

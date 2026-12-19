@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hybrid Analytic Differentiability for Physics Simulation - arXiv 2612.29429 论文总结">
+    <title>Hybrid Analytic Differentiability for Physics Simulation | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Hybrid Analytic Differentiability for Physics Simulation</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.29429<br><strong>分类:</strong> cs.RO, cs.LG<br><strong>发布时间:</strong> 2026-12-17</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Eliot Xing, Eric Heiden, Miles Macklin</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.29429">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.29429">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo&#39;s soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver&#39;s own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, while custom analytic derivatives handle kinematic and inertial tree recursions, where autodiff misses. Without modifying the forward dynamics in either code or formulation, we implement an efficient opt-in backward pass for MuJoCo Warp, a GPU-batched rewrite of MuJoCo in NVIDIA Warp, a framework that defines a kernel domain-specific language for physical simulation. Our experiments demonstrate their use in initial value problems, trajectory optimization, and system identification.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.29429" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

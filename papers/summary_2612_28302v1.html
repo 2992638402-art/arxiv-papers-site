@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hartigan-EM: One-Sample Profiled Updates for Expectation-Maximization - arXiv 2612.28302 论文总结">
+    <title>Hartigan-EM: One-Sample Profiled Updates for Expectation-Maximization | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Hartigan-EM: One-Sample Profiled Updates for Expectation-Maximization</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.28302<br><strong>分类:</strong> stat.ML, stat.CO<br><strong>发布时间:</strong> 2026-12-17</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Amnon Balanov, Tamir Bendory, Roy R. Lederman, Gilles Mordant</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.28302">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.28302">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>The classical Expectation-Maximization (EM) algorithm alternates between fitting the latent distributions and the shared model parameter $θ$. In high dimensions, EM can stall at poor fixed points even when jointly changing one observation&#39;s responsibility vector (soft allocation) and $θ$ would improve the empirical likelihood. Inspired by the difference between Lloyd&#39;s and Hartigan&#39;s algorithms for $k$-means, we propose Hartigan-EM (H-EM) for latent-variable models whose complete-data likelihood factorizes over observations. H-EM updates one latent distribution at a time after profiling out $θ$ by maximization. It then refits $θ$ and refreshes all latent distributions. Accepted updates never decrease the observed log-likelihood. Exact H-EM escapes an EM fixed point if changing one latent distribution raises the evidence lower bound (ELBO) after refitting $θ$. For a class of exponential-family models, we derive an exact expression for the likelihood gain. For fixed-weight Gaussian mixtures with known spherical covariance, we derive the profiled objective and provide a monotone iterative method for the update. We give a sufficient condition, in terms of the sample diameter, variance, and fitted component masses, for an EM fixed point to remain fixed under H-EM. The link between H-EM and Hartigan&#39;s algorithm is analogous to that between EM and Lloyd&#39;s algorithm. We prove that, as the variance tends to zero and the initial means approach the centroids of a Lloyd fixed partition, an H-EM update becomes a Hartigan relocation followed by a Lloyd reassignment, provided the best destination and the nearest-centroid assignments are unique. Numerical experiments show that, in some high-dimensional settings, H-EM improves held-out log-likelihood and outperform EM restarts under the same computational budget.</p>
+<h2>🏷️ 标签</h2>
+<p><code>AI</code> <code>机器学习</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.28302" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
