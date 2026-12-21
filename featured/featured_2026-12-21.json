@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-21",
+  "papers": [
+    {
+      "id": "2612.29267v1",
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
+      "authors": [
+        "Chuye Hong",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "published": "2026-12-17T17:57:48Z",
+      "updated": "2026-12-17T17:57:48Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.29267v1.pdf",
+      "category": "robotics"
+    },
+    {
+      "id": "2612.26895v1",
+      "title": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
+      "summary": "Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.",
+      "authors": [
+        "Arsyi Aziz",
+        "Jan Groot",
+        "Alex Zongo",
+        "Peng Wei"
+      ],
+      "published": "2026-12-16T16:25:22Z",
+      "updated": "2026-12-16T16:25:22Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.26895v1.pdf",
+      "category": "robotics"
+    },
+    {
+      "id": "2612.28372v1",
+      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
+      "summary": "Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition, or the distributive norm being enacted. We introduce FAIR-ALLOC, a trajectory-level audit spanning 5 LLM backbones across 4 agent architectures with different moral profiles in two resource allocation games: Stakeholder-Feedback Negotiation examines allocation revision within episodes, while Fairness Learning traces adaptation over game cycles under feedback, sanctions, reflection, and history. It separately measures allocation plans comparing traditional equality and contribution alignment, as well as acceptance, redistribution, and moral-profile fidelity. We find that feedback does not produce a uniform fairness improvement: acceptance is consistently associated with contribution alignment across backbones, but not with equality. Aggregate outcomes are also insufficient, as recipient composition can change by 4-16 points while total transfer remains nearly constant. Finally, neither agent architecture nor moral profiles provide LLM backbone-invariant fairness guarantees; prompted priorities are not always enacted or retained. These results show that fairness in adaptive LLM-based multi-agent systems is a closed-loop behavioral property that must be audited over full decision trajectory.",
+      "authors": [
+        "Mingjie Bi",
+        "Haiyan Feng",
+        "Yuqiao Du",
+        "Huacong Tang",
+        "Junjie Liao",
+        "Yipeng Kang",
+        "Fangwei Zhong",
+        "Zhou Ziheng"
+      ],
+      "published": "2026-12-17T10:45:54Z",
+      "updated": "2026-12-17T10:45:54Z",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.28372v1.pdf",
+      "category": "multimodal"
+    },
+    {
+      "id": "2612.29976v1",
+      "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+      "summary": "Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access to device resources, while users decide which ongoing tasks require attention and how to respond across applications. Autonomous task management delegates this coordination to the agent, which requires OS support across interactions: timely access to relevant changes, efficient cross-application capabilities, and execution under user authorization. We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms. An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends. We realize OS-native agents on Android and introduce DynamicWorld, a benchmark for managing multiple ongoing tasks on a shared Android phone while applications, system state, and user requests change over time. With GPT-5.4, our agent completes 78.4% of tasks over three runs, against 47.0% for the GUI agent MobileClaw, while using 51.1% fewer model calls.",
+      "authors": [
+        "Qiming Zhu",
+        "Shunian Chen",
+        "Wentao Ge",
+        "Zhengyang Tang",
+        "Xiaoguang Li",
+        "Pinjia He",
+        "Benyou Wang"
+      ],
+      "published": "2026-12-18T03:32:38Z",
+      "updated": "2026-12-18T03:32:38Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.29976v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.27881v1",
+      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+      "summary": "Multi-Agent Path Finding (MAPF) seeks collision-free paths from agents' starts to their goals. Lifelong MAPF (LMAPF) continuously assigns agents new goals upon reaching their current ones. Prior work shows that optimizing a \\emph{guidance graph} can mitigate congestion and improve throughput, measured in goals reached per timestep. A guidance graph is a directed weighted graph encoding moves in both directions and waits, with edge weights specifying action costs. Existing Guidance Graph Optimization (GGO) methods use evolutionary algorithms (EAs), treating the multi-robot system as a black box and optimizing edge weights through random mutation to maximize throughput. However, EA struggles in high dimensions, and optimized graphs lack explainability. We investigate large language models (LLMs) for automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the art? (2) Can these methods transfer zero-shot to unseen larger graphs with similar topology? (3) Can LLMs discover explainable GGO methods that inform future GGO and LMAPF research? We present AutoGGO, a framework using LLMs to discover and test GGO methods that construct guidance graphs directly or iteratively refine them using LMAPF simulation feedback. The best LLM-discovered guidance graphs improve throughput over the state of the art on five of six maps, by up to 36.5\\%. One discovered warehouse method generalizes to larger warehouses with similar layouts, improving throughput by up to 24.0\\% over the state of the art. We summarize and discuss the key insights discovered by LLMs while designing these methods.",
+      "authors": [
+        "Yulun Zhang",
+        "Yimin Tang",
+        "Erdem Bıyık",
+        "Sven Koenig",
+        "Jiaoyang Li"
+      ],
+      "published": "2026-12-17T04:23:39Z",
+      "updated": "2026-12-17T04:23:39Z",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.27881v1.pdf",
+      "category": "robotics"
+    }
+  ],
+  "ids": [
+    "2612.29267v1",
+    "2612.26895v1",
+    "2612.28372v1",
+    "2612.29976v1",
+    "2612.27881v1"
+  ]
+}
