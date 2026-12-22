@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-22",
+  "papers": [
+    {
+      "id": "2612.31743v1",
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, making it difficult to apply when models are accessed through closed-source APIs or under resource constraints. This work focuses on applying reinforcement learning to external agent components, including prompts, memory, retrieval, routing, tool policies, and orchestration logic, rather than updating base model weights. We review three related domains that improve frozen black-box LLM agents through reinforcement learning. First, black-box optimization and non-parametric techniques that refine prompts and contexts without updating model weights. Second, reward-driven adapters for Retrieval Augmented Generation (RAG) pipelines that optimize what to retrieve, when to retrieve, and how to refine queries or context selection to improve task success. Third, enhancing multi-agent frameworks with reinforcement learning for coordination and credit assignment. Recent market conditions further support these methods, as AI infrastructure demand is tightening global memory and storage supply with constraints expected to persist. These conditions make full model training increasingly expensive, strengthening the case for methods that raise success rates at low cost. Overall, this work provides a practical foundation for building AI agents that improve through experience as foundation models become simultaneously more capable and less accessible.",
+      "authors": [
+        "Pranshu Chaurasia",
+        "Bhupati Bhupen Singh Mohanta",
+        "Rohan Antony Viji",
+        "Praveen Kumar Gupta",
+        "Nilanjan Adhikari"
+      ],
+      "published": "2026-12-18T23:13:25Z",
+      "updated": "2026-12-18T23:13:25Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.31743v1.pdf",
+      "category": "multimodal"
+    },
+    {
+      "id": "2612.32677v1",
+      "title": "IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning",
+      "summary": "Infrastructure management planning (IMP) poses significant challenges for multi-agent reinforcement learning (MARL) due to the complexity of system-level interactions among components, large-scale decision domains, and global signals in objectives and constraints. Existing MARL environments rarely capture all these aspects systematically at the scale necessary for real-world implementation. To address this gap, we introduce IMP-act, a suite of multi-agent environments that model the interaction between maintenance actions and traffic dynamics in multi-component transportation networks under global budget constraints. Implemented in JAX, our environments achieve up to 90x speedup in training time compared to their equivalent NumPy/PyTorch implementations, enabling efficient experimentation at scale. We leverage this computational efficiency to benchmark state-of-the-art MARL algorithms against expert-based heuristic baselines in environments with up to 178 agents. Our results show that MARL methods can outperform the heuristic baselines, especially when agents need to coordinate maintenance actions under finite budgets. However, as the environment size increases, MARL algorithms exhibit greater performance variability and sometimes converge to suboptimal policies. To further examine the limitations exhibited by MARL policies, we introduce a budget-aware action-selection strategy that prioritizes local maintenance actions when the cost of a proposed joint action exceeds the available global budget. This budget-aware policy generally results in higher expected returns compared to the evaluated MARL policies, underscoring remaining challenges and the need for methodological advances in multi-agent learning, particularly under global constraints and network-wide interdependencies. The IMP-act benchmark suite is publicly available at https://github.com/AI-for-Infrastructure-Management/imp-act.",
+      "authors": [
+        "Daniel Hettegger",
+        "Prateek Bhustali",
+        "Pablo G. Morato",
+        "Ziead Metwally",
+        "Daniel Koutas",
+        "Giacomo Arcieri",
+        "Nandar Hlaing",
+        "Ashmita Bhattacharya",
+        "Daniel Straub",
+        "Konstantinos G. Papakonstantinou",
+        "Charalampos P. Andriotis"
+      ],
+      "published": "2026-12-20T00:08:47Z",
+      "updated": "2026-12-20T00:08:47Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.32677v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.30298v1",
+      "title": "Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks",
+      "summary": "We introduce the multi-vehicle road graph delivery problem, aimed at solving real-time delivery tasks using autonomous vehicle fleets. Our approach utilizes road graph representations to accurately capture the characteristics of urban road networks. To address this problem efficiently, we propose a multi-agent reinforcement learning (MARL) framework incorporating an attention-based state encoder, which effectively encodes the road network structure and package information. Our modified implementation of a multi-agent Tsallis actor-critic (MATAC) algorithm, combined with the state encoder, is trained to collaboratively minimize delivery makespan using individualized rewards that encourage cooperative vehicle routing behaviors. Experimental results on multiple benchmark maps demonstrate that our algorithm significantly reduces the makespan more than heuristic approaches, while achieving inference times much faster than an exact optimization method with competitive solution quality. These results highlight the applicability of our method for large-scale real-time delivery scenarios involving autonomous vehicles.",
+      "authors": [
+        "Geunje Cheon",
+        "Junseok Kim",
+        "Gunmin Lee",
+        "Subin Shin",
+        "Jeongho Park",
+        "Jaewon Lee",
+        "Hyeokjin Kwon",
+        "Songhwai Oh"
+      ],
+      "published": "2026-12-18T08:31:23Z",
+      "updated": "2026-12-18T08:31:23Z",
+      "categories": [
+        "cs.RO",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.30298v1.pdf",
+      "category": "robotics"
+    },
+    {
+      "id": "2612.30585v1",
+      "title": "ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows",
+      "summary": "Large language model multi-agent workflows increasingly use reinforcement learning to optimize specialized agents toward a shared system-level objective. This raises a fundamental question of what should be shared across agents and what should remain agent-specific. Existing parameter-sharing strategies either force multiple agents to update the same adaptation parameters or separate their adaptations entirely, creating a tension between parameter reuse and individual adaptation. To this end, we propose Agent-Specific Parameter-Efficient Core Tuning (ASPECT), which separates shared task-aligned adaptation structure from agent-specific parameter updates. ASPECT constructs a shared adaptation space from task calibration data and assigns each agent a compact private core within this space. This design allows agents to reuse common task structure while retaining distinct parameter adaptations and workflow-level coordination. Extensive experiments on Math and Code tasks demonstrate that ASPECT achieves a stronger performance--parameter efficiency trade-off than representative parameter-sharing baselines, with over 90% fewer trainable parameters. Our code is available at https://github.com/MaoMaoLYJ/ASPECT.",
+      "authors": [
+        "Yuanjun Li",
+        "Dapeng Li",
+        "Lingming Zeng",
+        "Shengtao Zhang",
+        "Rong Shen",
+        "Mingchao Zhang",
+        "Lin Cheng",
+        "Yiqun Chen",
+        "Xin Xin",
+        "Bin Zhang",
+        "Zhiwei Xu"
+      ],
+      "published": "2026-12-18T12:02:42Z",
+      "updated": "2026-12-18T12:02:42Z",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.30585v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.32906v1",
+      "title": "PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning",
+      "summary": "Large Language Model (LLM) agents exhibit emergent reasoning abilities through debate, critique, and self-reflection. However, most multi-agent systems only exchange final outputs between agents, which limits transparency and hinders the ability to diagnose and improve reasoning processes. PeerCoT introduces a structured and symmetric Chain-of-Thought (CoT) exchange protocol. In this system, peer agents transparently share reasoning traces, provide labeled critiques, and perform minimal-edit revisions before aggregation. This structure enables explicit measurement of process-level error-type identification, called Error Localization Success (ELS), within an agent's reasoning. We introduce and release AQUA-RAT-Corrupted and GSM8K-Corrupted, structured benchmarks synthetically designed to evaluate error localization and correction in multi-agent reasoning. PeerCoT achieves 64.1% accuracy in AQUA-RAT-Corrupted and 53.15% in GSM8K-Corrupted. PeerCoT maintains competitive accuracy and transparency compared to the baseline models while providing explicit error taxonomy, critique, and ELS. Beyond outcome-level performance, the structured critique protocol corrects 30.43% of initially incorrect solutions in merged outputs. By aligning cooperative critique with fine-grained reasoning supervision, PeerCoT introduces explicit error identification in collaborative reasoning.",
+      "authors": [
+        "Isha Chaturvedi",
+        "Rhys Llewellyn-Jones",
+        "Sage Rain Schaffer"
+      ],
+      "published": "2026-12-20T05:57:44Z",
+      "updated": "2026-12-20T05:57:44Z",
+      "categories": [
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.32906v1.pdf",
+      "category": "other"
+    }
+  ],
+  "ids": [
+    "2612.31743v1",
+    "2612.32677v1",
+    "2612.30298v1",
+    "2612.30585v1",
+    "2612.32906v1"
+  ]
+}

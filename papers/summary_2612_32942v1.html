@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers - arXiv 2612.32942 论文总结">
+    <title>Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.32942<br><strong>分类:</strong> cs.CV, cs.AI<br><strong>发布时间:</strong> 2026-12-20</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Bo-Wen Zhang, Yifan Cui, Xiaobin Zhu, Shuo Huang, Jihong Zhang, Xu-Cheng Yin</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.32942">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.32942">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Post-training quantization for video diffusion Transformers remains largely state-centric, calibrating low-bit models to match full-precision weights, activations, or denoising outputs at sampled states. Yet state fidelity does not guarantee dynamic fidelity: small pointwise errors may fluctuate across frames, corrupting denoising-response evolution and causing flicker, motion drift, and scene inconsistency. This mismatch is structural, because sampling updates propagate frame-wise response differences into subsequent latent dynamics. We propose TangentQuant, a two-stage framework built on a simple principle: quantize dynamics, not states alone. It preserves discrete temporal tangents, defined as adjacent-frame differences in full-model denoising responses. Tangent Lattice Construction calibrates scales with a joint state-and-tangent objective, making motion-sensitive variations representable before rounding. Denoising-Guided Projection then fixes the grid and applies AdaRound-style weight rounding with full-DiT output reconstruction. Across Open-Sora 1.0 and 2.0, TangentQuant consistently improves generation quality, temporal consistency, and FP16 fidelity. Under W4A4 on Open-Sora 1.0, it lowers FVD-to-FP16 by 6.6% and raises VBench Overall Consistency by 15.5% over the strongest baseline, while retaining FP16-like motion and low-bit efficiency. These results establish temporal response preservation as a key objective beyond isolated-state reconstruction.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.32942" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

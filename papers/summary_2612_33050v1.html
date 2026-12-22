@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs - arXiv 2612.33050 论文总结">
+    <title>FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.33050<br><strong>分类:</strong> cs.LG<br><strong>发布时间:</strong> 2026-12-20</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Qihong Lin, Jiang Liu, Zhi Zhou, Huabing Yan</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.33050">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.33050">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Recent work shows that the leading eigenspace of the full-parameter empirical Fisher matrix captures the steepest cross-layer update directions in large language models, enabling mechanistic curvature diagnosis and reinforcement-learning-free (RL-free) static weight editing. On half-trillion-parameter (550B) sparse Mixture-of-Experts (MoE) models, however, conventional iterative eigensolvers that preserve cross-layer coupling must repeatedly sweep all parameters and maintain tens of terabytes of Krylov basis vectors, resulting in out-of-memory (OOM) failures or multi-day runtimes. Because the empirical Fisher matrix exhibits an extremely tall-and-thin low-rank dual structure and concentrates its dominant spectral energy in a small subset of shared parameters, we propose FisherAcc, an algorithm--system co-design framework. Algorithmically, FisherAcc uses single-pass dual lifting to compress repeated full-parameter weight-gradient backpropagation down to a single pass, and introduces MoE split-rank lifting to cut routed-expert outer-product compute and temporary shard volume by 40%. At the system level, built around this sole multi-direction streaming backward pass, FisherAcc coordinates static reuse with four-tier storage, on-chip fused kernels, a five-track asynchronous pipeline with on-demand persistence, and swapless multi-NUMA host page-table governance. On Ascend 910B clusters, FisherAcc completes full-parameter decomposition across five architectures from 0.6B to 550B in 1.48--18.1 minutes. On 0.6B--35B models it delivers 36.6x--145x speedups over naive exact baselines; previously OOM 284B and 550B models finish in 7.85 and 18.1 minutes on 32 NPUs (full-parameter FP64 minimum principal-angle cosine 0.9994 against the synchronous reference), bringing half-trillion-scale second-order geometry into same-day multi-round iteration.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.33050" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
