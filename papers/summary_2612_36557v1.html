@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models - arXiv 2612.36557 论文总结">
+    <title>Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Not All Rollouts Teach: Contrast and Consensus in Online RL for Video World Models</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.36557<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-22</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Ziyi Zhou, Jiayi Wu, Zilei Yang, Yiran Zhang, Lingfeng Tan, Jiayu Hu, Jin Xu, Yong Dai, Mingkai Zheng, Yi Zhang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.36557">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.36557">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Video world models should predict how a scene evolves in response to a specified physical event, yet online post-training using self-generated rollouts often yields limited gains. We identify two missing ingredients: rollouts must provide informative alternatives for comparison, and the learning objectives must agree on the resulting update. We call these requirements contrast and consensus. We introduce COSMIC (COntrastive Sampling and Multi-objectIve Consensus), an online reinforcement learning framework that operationalizes both principles. We first construct PhysRL, a dataset comprising 1,371 target-free image-instruction conditions that pair a visible initial state with a specified physical event. For each condition, COSMIC generates structured alternative futures using antithetic initial-noise pairs, evaluates transition correctness and visual fidelity separately, and applies Sign Conflict-Aware NFT Optimization (SCAN) to suppress samples with conflicting reward-specific advantages. At the behavior-policy anchor, we show that each retained SCAN contribution is locally compatible with both reward objectives, whereas a sign-conflicting sample admits no nonzero compatible update along its NFT direction. With only 1.35K training conditions, COSMIC raises Cosmos-Predict2.5-2B from 81.0 to 82.0 in Overall Score and from 83.9 to 86.0 in Domain Score on PAI-Bench-G. It improves performance across all six domains while maintaining comparable visual quality, and outperforms the official 14B post-trained model by 1.0 Domain points. Our results show that self-generated futures provide effective supervision when they are organized to provide both contrast among rollouts and consensus among objectives.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.36557" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

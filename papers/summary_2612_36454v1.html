@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models - arXiv 2612.36454 论文总结">
+    <title>Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.36454<br><strong>分类:</strong> cs.RO, cs.CV<br><strong>发布时间:</strong> 2026-12-22</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Mateo Andrés Valcárcel Ríos, Eleni Dimitra Papadopoulou, Gabriel Esteban Quiñones Morales, Akira Tatsuya Shigemori, Mariana Isabel Cifuentes Robledo, Jason Scott</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.36454">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.36454">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>When a robot specializes a pretrained policy by replaying past experience, the replayed samples should match what the robot is doing, not merely what it sees. A recent experience-replay method for vision-language-action (VLA) models retrieves stored samples by cosine similarity between frozen visual embeddings, so frames from different stages of a manipulation that look alike, such as approaching an object and retreating from it, can retrieve each other. We propose phase-aware replay, which changes only the key that ranks replay candidates. To separate the stage of execution from appearance, a causal temporal encoder maps a short window of past visual embeddings to a temporal key, and we train this encoder with an existing self-supervised video-alignment objective on successful trajectories. Retrieval then ranks stored samples by a weighted sum of visual and temporal-key similarity, and the policy, adaptation objective, replay capacity, and inference procedure stay unchanged. We adapt OpenVLA to 10 held-out LIBERO-Long and LIBERO-Spatial tasks under appearance and layout shifts and compare phase-aware replay with seven baselines, including matched cosine retrieval and keys built from elapsed time or pooled frame history, and two reference conditions. In our experiments, 34% of the five nearest cosine neighbors come from an incompatible phase. Phase-aware replay raises the fraction of phase-compatible neighbors by 16 points and raises macro target-domain success with 12 target demonstrations by 6.4 percentage points relative to matched cosine replay (paired 95% confidence interval [2.3, 10.5]), with a 0.9-point drop in prior-domain success. The results suggest that retrieving by execution phase rather than appearance aids low-data specialization when visually similar frames recur across stages of a task.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.36454" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment - arXiv 2612.36394 论文总结">
+    <title>Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.36394<br><strong>分类:</strong> cs.LG, cs.AI, cs.AR, cs.NE<br><strong>发布时间:</strong> 2026-12-22</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Si Yong Lee, Hawon Park, Ryangjin Lee, Yoon Seok Yang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.36394">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.36394">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Spiking neural networks promise multiplier-free inference, but in practice their recurrences and projections still perform real multiplies, and the claimed efficiency is simulated rather than measured on hardware. We present Firefly, a spike-driven state-space model that we deploy as a fully multiplier-free integer pipeline, bit-exact on a real neuromorphic system-on-chip (SoC). Every heavy weight layer consumes binary spikes and the inter-block residual is itself a spike stream, so the backbone is accumulate-only; two-term additive powers of two then remove the last scalar multiplies, leaving no multiplier anywhere in the spike core, without retraining and within +0.42/+0.13/-0.11 pp of multiply-using int8 accuracy. Two design choices make this deployment exact and parallel: a gated soft-reset core written as a fixed-point iterate, so the parallel scan used in training and the sequential sweep used at inference evaluate the same recurrence (zero label-level train-deploy gap, bit-exact in integer arithmetic); and an input-projected gate, decoupled from the recurrent state, whose integer logit reduces consistently across channel-partitioned cores. Across PTB, ADFTD, and PTB-XL, trained FP32 Firefly matches the strongest transformer baselines at 11-110x fewer parameters and 1-3 orders of magnitude lower estimated energy by op count (while outperforming a prior spike-based SSM by +6.8 pp on PTB), and we verify the hardware claims directly: the on-device integer firmware is bit-exact against the integer reference on every full test set (PTB, ADFTD, PTB-XL) and stays within 0.2-0.9 pp of FP32 accuracy on each (on PTB, 87.18% FP32; 86.99% multiply-using int8, 87.41% multiplier-free); the channel-parallel mapping that the input-projected gate makes possible runs at 0.44 s/sample, an 8.38x end-to-end speedup over the scalar layer-partitioned baseline (2.40-2.66x from parallel mapping alone).</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.36394" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
