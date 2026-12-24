@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses - arXiv 2612.38860 论文总结">
+    <title>The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.38860<br><strong>分类:</strong> cs.LG, cs.AI, q-bio.QM<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Alejandro Flores Sepúlveda, Jean-Louis Reymond</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.38860">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.38860">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the Bitter Lesson, general setups overtake specialized algorithms as models scale, yet it remains open whether this holds in retrosynthesis, a domain with no cheap local execution oracle. We compare Freehand, a minimal coding-agent shell with only Python, RDKit, stock lookup and no chemistry prompt or templates, and Freehand+MLP, which adds one single-step multilayer perceptron reaction predictor, against zero-tool prompting, classical search and two published LLM harnesses, AND-OR Tree Search (AOT*) and template-guided route repair (RetroGraft). We evaluate every planner on URSA-expert-2026, a benchmark of 100 previously unsynthesized drug-like molecules, and on an additional held-out set of 100 clinical candidates and agrochemicals. All planners run in network-isolated environments without evaluator access; routes are scored after planning finishes and cross-checked with two independent forward predictors. On strong models, Freehand beats AOT* by 16 to 29 percentage points on first-route plausibility (Solv-2@1) at fourfold lower estimated API spend, and matches or beats RetroGraft with shorter routes, higher stereochemical fidelity and stronger forward recovery while winning by 16 to 18 points on the additional set ($p &lt; 0.001$). In our runs, AOT* rejected a passing GPT-6.3 Astra route on 10 of 100 targets and returned a failing one. By contrast, when we ran RetroGraft&#39;s template verifier on failing Freehand routes, it accepted 89% of them, explaining why RetroGraft stops repair early on flawed drafts. Only local classical search (RetroChimera-Retro*, 26% @1, 45% @10) still matches frontier minimal shells at zero API cost.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.38860" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

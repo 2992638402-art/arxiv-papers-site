@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs - arXiv 2612.38771 论文总结">
+    <title>Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.38771<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Yihan Cao, Jiazhao Zhang, Zhinan Yu, Wengang Fan, Renjiao Yi, Chenyang Zhu, Kai Xu</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.38771">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.38771">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Object goal navigation (ObjectNav) requires an agent to find an object of a specified category in an unfamiliar environment. Visual foundation models have improved object recognition, but agents often rely on policies learned in simulation or hand-crafted rules to decide where to search next. Large language models (LLMs) can guide these decisions, yet repeated visual inference and LLM queries introduce delays at each navigation step. Inspired by how humans update their cognitive states during object search, CogNav models navigation as transitions among five states. We present Fast-CogNav, which preserves this formulation while reducing the cost of perception, scene graph construction, and planning. Our perception module, BoxDet, combines BoxFusion&#39;s geometric box generation and multi-view fusion with Set-of-Box prompting. It runs a local vision-language model asynchronously to recognize objects. To reduce repeated visual inference, Fast-CogNav reuses fused object semantics and 3D geometry to infer spatial relations and updates the scene graph less frequently. Residual cognitive planning focuses the LLM on changes in the scene graph and recent navigation history. Confidence-driven landmark selection avoids additional LLM queries when the choice of landmark is unambiguous. On HM3D, Fast-CogNav achieves a success rate (SR) of 77.3% and a path-length-weighted success rate (SPL) of 38.9%, with competitive results on MP3D and RoboTHOR. In our evaluation, Fast-CogNav reduces the average processing time per navigation step from 3.03 s for CogNav to 0.81 s, a 3.74x speedup. Experiments on two physical robots further demonstrate its practical applicability.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.38771" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

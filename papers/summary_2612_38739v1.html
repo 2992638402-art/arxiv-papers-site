@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Leveraging Pixel-Space Future Prediction for Saliency-Guided Visual Reinforcement Learning - arXiv 2612.38739 论文总结">
+    <title>Leveraging Pixel-Space Future Prediction for Saliency-Guided Visual Reinforcement Learning | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Leveraging Pixel-Space Future Prediction for Saliency-Guided Visual Reinforcement Learning</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.38739<br><strong>分类:</strong> cs.CV, cs.LG<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Yoshiki Kato, Koma Torii, Yuji Yamauchi</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.38739">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.38739">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>In visual reinforcement learning, a critic can learn to evaluate the current action using value estimates from predicted images. Background features unrelated to the task can influence these estimates. To reduce this sensitivity, we apply saliency guidance to both observed and predicted images. We use DeepLIFT to estimate each pixel&#39;s contribution to the action value (Q-value) and form binary masks by thresholding the scores and applying morphological closing. During training, we penalize changes in Q-values when pixels outside the masks are replaced. Mask prediction serves as an auxiliary task for the shared encoder. The trained policy selects actions directly from observations without predicting future frames or computing saliency maps. We trained policies with standard backgrounds and evaluated them with video backgrounds. At 50,000 steps, we compared mean returns across three runs per condition, one per training seed. With prediction horizons of two and four frames, our method achieved higher mean returns than Saliency-Guided Q-Networks (SGQN) on all three continuous control tasks. Of the three horizons tested, two frames yielded the highest mean on each task. With nine frames, mean returns fell below those of SGQN on two tasks. On Cartpole Balance with two predicted frames, mean returns were 795.6 with saliency guidance and 226.7 without it.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.38739" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

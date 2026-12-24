@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers - arXiv 2612.38709 论文总结">
+    <title>ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.38709<br><strong>分类:</strong> cs.RO<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Junyu Shi, Yong Sun, Yuyang Xu, Zhiyuan Zhang, Qiang Nie</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.38709">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.38709">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Pretrained humanoid motion trackers run frozen on robots that drift from their training hardware, as when actuators weaken, gains are retuned, payloads change, or delay grows. A fixed gain table cannot serve them all, since weak joints and loads need a stiffer servo whereas delay requires a softer one. Held over each control period, a target or torque residual shifts only the torque offset and cannot restore the inner-loop stiffness and damping. Adapting the servo itself cannot simply restore nominal impedance: the adapter must choose each joint&#39;s desired impedance before commanding it through the changed hardware, since capping the command for delay leaves a weakened joint too soft. Moreover, exact compensation erases the kinematic evidence of the change from subsequent motion. We present ReTone, which separates impedance choice from hardware compensation without altering targets, using a tone layer to raise desired gains when a momentum residual rises. A recurrent restoration network then converts these desired gains into gain and feed-forward commands by imitating a privileged teacher that caps desired impedance before compensating hardware, using command-referenced signals and per-joint memory to persist once motion recovers. Across five trackers on BodyShift (15,238 scenarios each), ReTone averages 79.6% success, outperforms original gains (56.9%), tuned fixed gains (71.2%), and policy-rate residual adapters, and cuts jerk by 45.3% versus tuned gains. Experiments on a Unitree G1 and an AgiBot X2 Ultra demonstrate real-robot feasibility across payloads, lowered gains, delay, and emulated weakness. Project page: sorenshi.github.io/retone-project-page/.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.38709" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learning Gaussian Mixture Models using PSD Density Fitting - arXiv 2612.38154 论文总结">
+    <title>Learning Gaussian Mixture Models using PSD Density Fitting | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Learning Gaussian Mixture Models using PSD Density Fitting</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.38154<br><strong>分类:</strong> cs.LG, cs.DS, math.ST, stat.ML<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Sitan Chen, Alkis Kalavasis</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.38154">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.38154">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>We study the problems of density evaluation and learning to sample from a mixture of $k$ Gaussian components in $d$ dimensions with unknown means and covariances, without any separation assumptions on the underlying mixture components. We give an algorithm that learns a density evaluator from i.i.d. samples drawn from the true Gaussian mixture model (GMM) with minimum weight $λ_{\min}$ within accuracy $\varepsilon$ in total variation distance using [ d^{\mathrm{poly}(1/λ_{\min})\log(1/\varepsilon)} ] runtime. Prior density estimation algorithms, that do not make strong assumptions on the components (like spherical covariances), have either exponential dependence on $d$ or have doubly exponential dependence on the number of components $k$ (even for constant accuracy). Our approach combines two ingredients: First, we show that, given a list of Gaussian distributions that contains $k$ elements that coarsely estimate the true components, then for any $i \in [k]$, there is a low-degree polynomial that approximates the square-root of the density ratio between the true $i$-th component and its coarse estimate. Given this structural result, our algorithm then transforms the search for the coefficients of these polynomials into a positive semi-definite (PSD) optimization program that can be efficiently solved by maximizing a log-likelihood objective via gradient descent. Finally, our estimated density is efficiently samplable, yielding a sampler to the unknown mixture. This gives a faster algorithm for learning to sample general GMMs, improving on prior work of Chen, Kontonis, and Shah. Our framework hence provides a unifying approach for the problems of density evaluation and learning to sample.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.38154" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
