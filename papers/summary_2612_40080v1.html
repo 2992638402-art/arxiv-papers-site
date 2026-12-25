@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies - arXiv 2612.40080 论文总结">
+    <title>VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>VineFuse: Diffusion-Synthesized Leaves for Label-Efficient Disease Recognition in Grapevine Canopies</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.40080<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Chi-En Chiang, Wei-Zhen Liang, Jingqiu Chen, Xin Qiao, Violeta Tsolova, Haw Yen, Stephen Scott, Zonglin Yang, Fuchen Li</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.40080">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.40080">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Most grapevine disease recognition studies rely on close-up imagery and extensive manual annotation. This study presents VineFuse, a pipeline that recognizes foliar disease in whole-canopy images from fixed edge computing cameras using few annotated images. In 2024, eight cameras collected 1,500 images of muscadine grapevines at a research vineyard in Florida, and each canopy was divided into 640 by 640 px tiles. The tiles of 100 images were labeled background, diseased (angular leaf spot or black rot), or healthy, and the other 44,205 tiles were left unlabeled. Two diffusion models turned healthy leaves in the training tiles into diseased ones: a harmonization model matched a pasted diseased leaf from a public dataset to the lighting and color of the canopy, and an in-place translation model redrew a healthy leaf as diseased. A ConvNeXt V2-Tiny encoder was pretrained with self-supervision on the unlabeled tiles, and classifiers were trained on the real tiles of 5 to 62 annotated images, alone or with harmonized or translated tiles. On 500 test tiles from the 2026 season, classifiers trained on five annotated images reached a macro-F1 of 0.537 with real tiles alone, 0.786 with harmonized tiles, and 0.855 with translated tiles; with all 62 images, 0.689, 0.878, and 0.937. Classifiers trained on five annotated images with synthetic tiles outperformed those trained on all 62 without them. Exported to NCNN, a classifier trained with translated tiles processed an image on the camera&#39;s Raspberry Pi 5 in at most 195.7 s, within the 30-min capture interval.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.40080" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

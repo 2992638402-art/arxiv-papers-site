@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TorchSpec: A Framework for Disaggregated Speculative Decode Training - arXiv 2612.40677 论文总结">
+    <title>TorchSpec: A Framework for Disaggregated Speculative Decode Training | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>TorchSpec: A Framework for Disaggregated Speculative Decode Training</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.40677<br><strong>分类:</strong> cs.DC, cs.LG<br><strong>发布时间:</strong> 2026-12-24</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Yubo Wang, Yinghui Liu, Qingyang Wu, Doğaç Eldenk, Yineng Zhang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.40677">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.40677">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algorithms, such as EAGLE-3 and DFlash, require target hidden states for every token and therefore a forward pass through a model with billions to trillions of parameters. For a frontier target such as Kimi-K3, a common data recipe contains about 300K samples of up to 64K tokens. Offline generation writes tens of terabytes of hidden states before draft training can begin. Changing the target checkpoint or the captured layers can require regenerating the entire set. In our Kimi-K3 configuration at 64K context, the target weights and the draft&#39;s training state under forward KL loss together exceed the available memory per GPU. Colocation also fixes the ratio of inference to training capacity, even though the bottleneck shifts across workloads. We present TorchSpec, a training framework for speculative decoding that disaggregates target inference and draft training into independently sized GPU pools connected by a store that streams target states through bounded memory. We also designed an offline replay mode for draft training algorithms that benefit from multiple epochs over the same data, such as DSpark and DFlash. We used TorchSpec to train the released Kimi-K3 drafts (EAGLE-3, DFlash2 and DSpark) at context lengths of up to 64K without writing hidden states to storage. A single DSpark training run processed about 2.18B input tokens in 1.1K GPU-hours. The DFlash2 draft improves serving throughput over non-speculative decoding by 2.1$\times$ at concurrency 1 and 1.16$\times$ at concurrency 32. TorchSpec&#39;s design also lays the foundation for online draft training where samples are collected from a running inference service.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.40677" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

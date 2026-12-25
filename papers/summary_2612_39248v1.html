@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bounded-Memory Dirichlet Process Posterior Sampling: Logarithmic Regret Where Parametric Approximations Stall - arXiv 2612.39248 论文总结">
+    <title>Bounded-Memory Dirichlet Process Posterior Sampling: Logarithmic Regret Where Parametric Approximations Stall | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Bounded-Memory Dirichlet Process Posterior Sampling: Logarithmic Regret Where Parametric Approximations Stall</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.39248<br><strong>分类:</strong> stat.ML, cs.LG<br><strong>发布时间:</strong> 2026-12-23</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Sumit Vashishtha, Odalric-Ambrym Maillard</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.39248">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.39248">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Thompson Sampling achieves logarithmic frequentist regret in conjugate exponential families, yet real-world bandit rewards are often multimodal, heavy-tailed, or lack known support bounds. In these settings, parametric Laplace approximations frequently freeze on suboptimal arms, whereas Non-Parametric Thompson Sampling (NPTS) and full-history Dirichlet Process Posterior Sampling (DPPS) require linear $\mathcal{O}(t)$ per-step computation and, for NPTS, a known reward upper bound. We first clarify why Laplace-TS stalls: local inverse-Hessian curvature at a suboptimal mode underestimates tail uncertainty, causing unconditional linear regret on smooth non-concave likelihoods and exponential finite-horizon stalling on sparse-prior logistic bandits. We then propose and analyze a constant-time approximation of DPPS combining Vitter&#39;s without-replacement reservoir with finite stick-breaking truncation. Despite $\mathcal{O}(1)$ per-step time and memory, the policy preserves stochastic optimism at any truncation depth, recovers logarithmic $\mathcal{O}(\sum_{a \ne a^\star} \frac{\log T}{Δ_a})$ regret once reservoir capacity scales logarithmically with $T$, and contains NPTS as an exact one-atom limit. Centering reservoir draws around the exact running mean removes empirical subsampling bias in practice, eliminating arm starvation across multimodal, jackpot, and logistic benchmarks.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.39248" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
