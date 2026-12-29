@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression - arXiv 2612.42842 论文总结">
+    <title>PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.42842<br><strong>分类:</strong> cs.LG<br><strong>发布时间:</strong> 2026-12-26</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Dico Angelo</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.42842">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.42842">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K subtraction (2 B/head/ch, half of KIVI&#39;s 4 B metadata), two-round staggered FWHT, Panter-Dite Gaussian Lloyd-Max quantization, and per-token FP16 MMSE scaling, accelerated by PyTorch MPS/CUDA, single-launch K-tiled Triton CUDA, and fused Apple MLX Metal kernels inside drop-in PinForgeKVCache(transformers.Cache). On live NVIDIA A100-SXM4-40GB with full native BF16 Qwen2.5-7B-Instruct weights, fused Triton CUDA achieves bit-exact packed parity across FP16/BF16 and processes 16,384 tok x 28 layers in 22.90 ms at 4-bit (4.48x vs PyTorch CUDA) and 24.10 ms at 2-bit (1.96x). Live native-BF16 PinForgeKVCache scales from 4K to 16,384 tokens, shrinking KV bytes from 899.45 MB to 233.17 MB (4-bit, 3.86x) and 120.96 MB (2-bit, 7.44x, saving 776.1 MB peak VRAM at 86.1% BF16 speed) with 5/5 (100%) live Passkey NIAH at 4K and 8K. On 8K native-BF16 WikiText-2, PinForge beats NeurIPS 2024 KVQuant-1%-Sparse at both bit widths using 8.5%-15.3% less RAM (4-bit KL -46.6%, p=1.21e-5; 2-bit PPL 3.72 vs 3.77) and cuts PolarQuant* KL by -52.9% (p=5.38e-17). We also report Tesla T4 7B (6.70x Triton), Apple MLX (101.4x, 75.0% vs 68.8% 2-bit RULER), 36/36 vector wins, a 0.908 ms live 16x index over 28,187 vectors, honest caveats, and six Ed25519 + RFC 6962 Merkle receipts.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.42842" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

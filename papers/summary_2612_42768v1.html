@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models - arXiv 2612.42768 论文总结">
+    <title>Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.42768<br><strong>分类:</strong> cs.LG, cs.AI<br><strong>发布时间:</strong> 2026-12-26</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Dev Patel, Krrish Bhagat, Meet Purohit, Shis Maheta</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.42768">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.42768">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Block-diffusion language models commit KV-cache entries at block finalisation, so the operationally relevant staleness horizon runs from a token&#39;s crossing time to the freezing of its block. We show that the standard drift label measured over this horizon is confounded: it grows mechanically with how long an entry dwells in cache before the block freezes. On LLaDA-8B-Instruct (200 prompts, 25,600 tokens) dwell time alone predicts block-finalisation drift at rho = +0.610, better than any zero-cost signal; projecting it out costs entropy 81% of its correlation (+0.515 -&gt; +0.098) while distance-to-nearest-unresolved-token loses 4% (-0.213 -&gt; -0.203). We then ask whether the surviving signal changes a caching decision, and find it does not, but for an instructive reason. Comparing refresh policies under an exact cache simulation, every static-scoring policy loses to uniform random refresh, including an oracle with perfect knowledge of true final drift (-0.176, p &lt; 0.0001), while every time-varying policy ties it, even a dynamic oracle with exact per-step staleness. A replay of the refresh schedules explains why: static scoring starves the same entries indefinitely, and adding a staleness term to a rotation schedule more than doubles the worst starvation gap. The binding constraint on block-diffusion KV refresh is coverage, not ranking. We release the harness, 10,688 labelled token records with 32-layer drift traces, and all analysis code.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.42768" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

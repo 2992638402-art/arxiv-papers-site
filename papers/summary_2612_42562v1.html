@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation - arXiv 2612.42562 论文总结">
+    <title>Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.42562<br><strong>分类:</strong> cs.CL, cs.LG<br><strong>发布时间:</strong> 2026-12-26</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Shangquan Sun, Ting Gong, Ruoyu Chen, Siyuan Liang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.42562">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.42562">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>On-policy self-distillation (OPSD) fine-tunes a reasoning model on its own sampled solutions, with the same model, shown the reference solution, acting as the teacher. Its gains are fragile: accuracy improves for about a hundred steps and then falls. Training Qwen3-1.7B and 4B with LoRA on competition math, we find two properties of the recipe that shape this behaviour. First, the published loss caps every term of its per-token KL divergence. In our measurements the cap hits the teacher&#39;s preferred token at more than a third of positions, and there it reverses the training signal: the student is pushed away from that token. Yet replacing the cap&#39;s backward rule with one that keeps the signal makes the student 5 to 7 points worse, so how the cap passes gradient matters. Second, as accuracy falls, the weights drift steadily in one direction instead of oscillating, moving past a better point. A smaller learning rate chosen on held-out problems largely avoids the decline and raises the final 1.7B score from 38.1 to 41.0; at that rate, none of the interventions we test helps. Half of the twelve recent papers we examined report the best checkpoint on the test set, which hides the decline. We recommend reporting the final checkpoint at a learning rate chosen on held-out data.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.42562" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

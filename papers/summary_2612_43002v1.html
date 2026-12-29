@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models - arXiv 2612.43002 论文总结">
+    <title>Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.43002<br><strong>分类:</strong> cs.LG, q-bio.BM<br><strong>发布时间:</strong> 2026-12-26</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Mufan Qiu, Sharmi Banerjee, Athanasios Nikolakopoulos, Gherman Uritskiy, Hamid Mohamadi, Huda Khayrallah, Jonah Noh, Jiachen Li, Mostafa Karimi, Tianlong Chen, Bella Dubrov, Shang Shang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.43002">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.43002">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model should divide its capacity, between the encoder and the decoder and between dense and sparse Mixture-of-Experts (MoE) feed-forward layers, has not been measured across model scale and training data. We train 120 encoder-decoder PLMs spanning four scales from 40M to 1B active parameters, three encoder/decoder allocations of a fixed layer budget, dense and MoE feed-forward layers, and 8B to 128B training tokens, and we evaluate them by pre-training loss, zero-shot fitness prediction on 217 ProteinGym deep mutational scanning assays, and 21 supervised tasks. Two allocation rules follow. First, giving five-sixths of the layers to the encoder improves zero-shot fitness prediction in every matched comparison from 8B to 64B tokens, raising mean Spearman correlation by 0.068 for dense and 0.090 for MoE models while using 7-10% fewer active parameters; at the measured 8B-versus-64B endpoints for 100M-500M MoE models, a 5-of-6 model trained on 8B tokens scores at least as high as a symmetric model trained on 64B tokens. Second, MoE lowers the pre-training loss frontier and improves fitness prediction in all five ProteinGym function categories, and encoder-heavy allocation strengthens its advantage on most supervised tasks. Used together, the two rules raise mean ProteinGym Spearman correlation by 0.125 on average over the symmetric dense design, improving every matched comparison. Because protein sequence databases are small relative to current compute budgets, placing capacity in the encoder and in sparse experts gives a data-efficient way to scale encoder-decoder PLMs.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.43002" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

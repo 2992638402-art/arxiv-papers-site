@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="REMCO: Resolution-Level Matryoshka Supervision for Learnable Token Compression in Visual Document Retrieval - arXiv 2612.42890 论文总结">
+    <title>REMCO: Resolution-Level Matryoshka Supervision for Learnable Token Compression in Visual Document Retrieval | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>REMCO: Resolution-Level Matryoshka Supervision for Learnable Token Compression in Visual Document Retrieval</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.42890<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-26</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Zijing Cai, Yuzhe Wang, Fengbin Zhu, Wenjie Wang, Fuli Feng, Richang Hong, Meng Wang, Tat-Seng Chua</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.42890">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.42890">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Visual Document Retrieval (VDR) aims to retrieve relevant document pages by matching textual queries against page images. Efficient VDR requires compact representations that preserve global layout and fine-grained details. Our previous work, MURE, introduced X-VisEmb to capture both at multiple resolutions. MURE reduces storage costs by clustering page vectors after training. However, its retrieval loss supervises the original page vectors, while MaxSim scores the cluster centroids. We propose REMCO, an end-to-end framework in which learnable target tokens replace clustering and aggregate whole-page and regional evidence into a compact, coarse-to-fine vector sequence. Extending MURE&#39;s resolution-level Matryoshka supervision, we apply the retrieval loss directly to the prefix retained at each token budget. Because candidate matches vary with prefix length, we jointly optimize shared query tokens across all prefixes, enabling budget selection without retraining. At inference, training-free token dehomogenization attenuates redundant matching directions within query representations and across target-token groups without increasing token counts. REMCO outperforms the respective state-of-the-art baselines in our evaluation by 1.2 points in mean NDCG@5 on ViDoRe V1/V2 and 4.7 points in mean NDCG@10 on ViDoRe V3. Separate efficiency tests confirm that REMCO uses 22% of ColQwen3.5&#39;s offline index storage and incurs 70-75% of its online retrieval latency.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.42890" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
