@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback - arXiv 2612.46196 论文总结">
+    <title>SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.46196<br><strong>分类:</strong> physics.optics, cs.LG<br><strong>发布时间:</strong> 2026-12-29</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Yanghan Zhou, Weijian Hu, Xiaolong Qian, Yao Gao, Kaiwei Wang</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.46196">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.46196">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Many learning-based lens design methods predict complete starting prescriptions in one pass from target specifications without incorporating the evolving optical state during construction. However, each optical surface changes ray propagation and shapes downstream design decisions, limiting open-loop prediction when upstream surfaces change or packaging constraints tighten. To address this, we propose SurfaceGen, a physics-guided sequential framework that learns ray-control strategies with live ray-tracing feedback for both surface-by-surface lens design and prescription continuation. At each step, a state-conditioned Transformer predicts the next surface&#39;s spacing, curvature, and material from target specifications, prescription history, and the current ray-traced optical state. To account for long-range inter-surface coupling, terminal optical lookahead evaluates candidate surfaces by temporarily completing and ray-tracing the full lens, while multi-anchor local search refines promising parameters. Compared with a history-only model, optical-state feedback reduces the median polychromatic RMS spot radius by 23.9% and increases valid continuation rates from 27% to 73% and from 2% to 35% under $0.5σ$ and $1.0σ$ curvature perturbations, respectively. Under a 20% reduction in allowable total track length, SurfaceGen still maintains 85% physical validity. Across 100 test specifications, it achieves a 96% success rate and a 10.12 $μ$m median RMS spot radius, clearly outperforming both LensNet and DeepLens, while component-ablation and data-scaling tests confirm each module&#39;s contribution and consistent gains with larger training sets. These results demonstrate that integrating learned sequential priors with live ray-tracing feedback enables robust lens design and continuation beyond static starting-point generation.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.46196" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

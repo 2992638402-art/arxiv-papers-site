@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding - arXiv 2612.46042 论文总结">
+    <title>FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.46042<br><strong>分类:</strong> cs.CL, cs.AR, cs.CR, cs.LG<br><strong>发布时间:</strong> 2026-12-29</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Taehyun An, Dongkun Shin</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.46042">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.46042">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Target quantization accelerates speculative verification, making draft execution cost increasingly important. W4A4 drafting reduces this cost, but lower verifier agreement can offset the gain. On DFlash and DSpark, the conditional-acceptance gap to a 16-bit draft widens toward later positions even under basis-consistent rotation-based PTQ (Aligned PTQ). We call this phenomenon quantization-induced suffix decay. We propose FLASHLight, which reframes W4A4 draft quantization as selecting a low-bit representation for the deployed verifier rather than relying solely on reconstruction of the high-precision draft. With target and draft weights frozen, FLASHLight calibrates the quantization-sensitive interface, then selects an independent draft basis using verifier guidance and a prefix-coupled overlap objective for accepted-prefix preservation. Across six datasets on DFlash and DSpark, FLASHLight reaches 99.0-100.2% of the greedy-decoding acceptance length (AL) of the 16-bit draft paired with the same W4A4 target, improving average AL over Aligned PTQ by 16.1-23.8%. Under greedy decoding, measurements on a single RTX 4090 show 36.2-36.7% higher mean end-to-end throughput at batch size 1 than that reference. Under $T=1$ stochastic sampling, FLASHLight improves average AL over Aligned PTQ by 7.7-14.6% and achieves 2.9-28.4% higher end-to-end throughput than W4A16 drafts across batch sizes 1-16.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.46042" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

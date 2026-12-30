@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Weight approximation error is a poor guide to image quality in diffusion U-Nets - arXiv 2612.46198 论文总结">
+    <title>Weight approximation error is a poor guide to image quality in diffusion U-Nets | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Weight approximation error is a poor guide to image quality in diffusion U-Nets</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.46198<br><strong>分类:</strong> cs.CV, cs.LG<br><strong>发布时间:</strong> 2026-12-29</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Yuta Endo, Michikazu Kobayashi</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.46198">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.46198">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Making a trained image diffusion model smaller means deciding what to remove. Common rules keep the largest weights or directions, because these approximate the original weights best. Does a projection that approximates the weights well also preserve image quality well? We test this in convolutional diffusion models by projecting their $3\times 3$ kernels onto low-dimensional subspaces, generating images without retraining, and comparing the approximation error with the quality of the images. The error is a poor guide, because it ignores which weights it falls on and where in the network it arises. When all kernels are projected onto one six-dimensional subspace, the principal components give the smallest error. Using one dimension to preserve the central weight of the kernel makes the error larger, yet lowers the Fréchet Inception Distance (FID) by 41 to 53% in six models, whereas preserving a neighboring weight instead raises it by 12 to 27%. At about the same total error, changing only the outer, high-resolution stage degrades the images far more than changing only the inner, low-resolution stages. The results suggest two things that a pruning or low-rank criterion could take into account besides the size of the error: the position of a weight in its kernel, and its layer.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.46198" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
