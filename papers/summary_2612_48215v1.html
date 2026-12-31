@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models - arXiv 2612.48215 论文总结">
+    <title>vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.48215<br><strong>分类:</strong> cs.CR, cs.AI, cs.CL<br><strong>发布时间:</strong> 2026-12-30</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Junfeng Zhao, Yifan Dou, Yuan Li, Lei Zheng, Jialai Wang, Chenglong Li, Charles Zhang, Wenyu Zhu</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.48215">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.48215">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Runtime defenses for large language models (LLMs) typically inspect inputs before execution or outputs after decoding, leaving the prefill-to-decode boundary underused. We present vCRIS, a runtime safety control framework that uses existing target-model states at this boundary to make request-specific decisions. vCRIS derives a lightweight risk signal from model-specific cross-layer representation changes and maps it to ALLOW, ESCALATE, or BLOCK actions. This enables direct decoding of low-risk requests, external adjudication of uncertain requests, and pre-generation blocking of high-risk requests. Across six target models from four model families, cross-layer representations provide strong development-stage discrimination, while frozen evaluation shows architecture-dependent transfer and no uniform advantage over single-layer baselines. A frozen Qwen2.5-7B configuration achieves 0.9251 AUROC on a fresh 1,000-example confirmation set and 0.9139 AUROC on XSTest. On an independent 400-request end-to-end set, three-way routing reduces unsafe compliance to 2.0% at the cost of increased benign rejection. Selective two-way routing reduces guard invocation from 100% to 72.75% while preserving comparable observed unsafe-compliance behavior with no increase in benign rejection. In a separate test (128 requests, 50% harmful, concurrency 16), instrumentation lowers throughput by 3.6%. Three-way routing blocks 48.44% directly and raises throughput by 57.7% over always-on guarding. Under hard-benign distribution shift, useful risk ranking persists while source-calibrated thresholds degrade, and a privileged score-guided stress test raises unsafe compliance from 1% to 9%. These results position vCRIS as a pre-decode risk-allocation and control mechanism whose decision authority depends on deployment-specific calibration and downstream guard quality, rather than as a standalone safety oracle.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.48215" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

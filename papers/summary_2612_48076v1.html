@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting - arXiv 2612.48076 论文总结">
+    <title>ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.48076<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-30</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Jinqian Yang, Yichen Wu, Zhiwu Wang, Wanhua Li, Renzhen Wang, Xiangchu Feng, Xixi Jia</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.48076">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.48076">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Feedforward 2D Gaussian splatting reconstructs scenes from two posed images by predicting Gaussian centers in each source view. Since training is mainly driven by target-view reconstruction, these centers receive weak and indirect geometric supervision. To strengthen center supervision, sparse cross-view correspondences offer reliable triangulated points, but this geometry is available only at matched pixels. The remaining challenge is to propagate such match-level geometry to nearby unmatched centers on the same surface. We propose ChartSplat, which converts each verified match into a local surface chart and propagates its geometric signal to neighboring centers during training. ChartSplat constructs a shared local chart and two independently sampled source-side center sets, and supervises their centers with three complementary constraints: seed localization anchors the matched 3D point, plane adherence constrains unmatched centers within the local chart, and cross-view set alignment couples the two center distributions. The resulting geometry updates are selectively routed through a bounded center-correction branch. At inference, all chart construction and routing modules are removed, preserving the original feedforward pipeline with only the learned correction branch. Extensive experiments demonstrate that ChartSplat provides consistent and transferable gains. On RE10K, it surpasses SurfSplat by 0.46 dB in average PSNR, improving all overlap groups. It further achieves the best PSNR among the compared posed-input methods on ACID, DTU, and ScanNet.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.48076" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

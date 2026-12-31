@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs - arXiv 2612.48117 论文总结">
+    <title>RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.48117<br><strong>分类:</strong> cs.CV<br><strong>发布时间:</strong> 2026-12-30</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Hunor Laczkó, Meysam Madadi, Sergio Escalera, Hugo Bertiche Argila, Thabo Beeler</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.48117">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.48117">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Articulated characters continually change pose as they interact with one another and their surroundings. To keep these interactions plausible, a system must tell when surfaces meet and how they should move apart. Collision and contact queries need that information quickly. A signed distance field reports both distance to a surface and which side a point lies on, but a skinned rig defines a deforming surface rather than providing these quantities directly. Mesh queries must re-skin it and update a bounding volume hierarchy (BVH) every frame, while learned body fields require motion-capture training data or posed runtime meshes. We present RigSDF, which learns a real-time signed distance field for a skinned articulated rig using only the rig itself as supervision. We sample training poses within per-joint angle intervals; the posed rig mesh supplies distance labels for each sampled pose, without 3D scans, registrations, or motion capture. At inference, RigSDF queries the field directly from shape and pose without a mesh or tree rebuild. Pose-dependent weights fold into compact part networks once per pose, and predicted part boxes skip most part evaluations across a 64-joint human body, a biped, and a quadruped. Compared with VolumetricSMPL , trained on the same parts and training poses, RigSDF improves near-surface distance and gradient accuracy. For batched uniform distance queries, it also runs faster than VolumetricSMPL and a GPU BVH. We demonstrate its use in grasping, self-penetration resolution, and cloth draping.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.48117" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
