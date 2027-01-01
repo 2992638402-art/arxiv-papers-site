@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing - arXiv 2612.50053 论文总结">
+    <title>Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.50053<br><strong>分类:</strong> cs.CV, cs.GR, cs.LG<br><strong>发布时间:</strong> 2026-12-31</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Tong Zhang, Yuxuan Cheng, Bangjie Yin, Bo Li, Yun Peng</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.50053">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.50053">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Training-free video editors often turn subject-token cross-attention from a hand-picked block into a spatio-temporal mask restricting where generation may change. Probing video diffusion transformers across blocks, backbones, and model scales reveals this signal does not behave like a coherent mask; instead, it forms an unstable latent field that shatters into scattered spatial islands and shifts sharply between consecutive frames. Intuitive layer heuristics fail in opposite directions: FlowDirector&#39;s hand-picked extraction block is the most fragmented in the network, whereas the most coherent block is an unselective trap diffusing across much of the scene. This exposes a structural split. Spatial fragmentation and temporal jitter are repairable after extraction, whereas missing figure-ground separation cannot be recovered by any smoother and requires layer selection. Natural transplants from image editing also fail on video backbones because video self-attention graphs are nearly fully connected across blocks and the frame axis is homogeneous rather than directional. We propose MAFIC, a training-free mask-field calibration framework reading all signals from the editor&#39;s existing forward pass. MAFIC scores blocks by figure-ground separation under an area prior, merges spatial fragments via local attention-conductance diffusion guided by adjacent-token self-attention affinities, and aligns consecutive frames with zero-phase bidirectional exponential filtering. Across FiVE and TGVE-2023, MAFIC stabilizes edit masks on nearly every video, jointly improves spatial overlap and temporal stability over FlowDirector, reduces background leakage without degrading target synthesis, remains effective when external segmenters fail on source-absent inserted objects, and lets FlowDirector remove velocity averaging for substantial latency reduction while exceeding default mask quality on both axes.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.50053" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

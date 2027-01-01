@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-01",
+  "papers": [
+    {
+      "id": "2612.48261v1",
+      "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+      "summary": "Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures. However, when agent capabilities also change, the same action may produce different effects even under the same role. Without explicit capability descriptors, agents must infer from local interactions whether a familiar action falls short of or exceeds coordination demands. Because capabilities manifest through action outcomes, our key insight is to measure coordination gaps in units of the state changes an agent can achieve in one step. Building on this insight, we introduce Relational Action-Effect Valuation (RAEV). Each agent estimates candidate action effects from local interactions, expresses effects and task discrepancies on a common scale of achievable changes, and evaluates each action across visible relations. Theoretically, we characterize how coordination relations jointly constrain acceptable action-effect magnitudes and establish sufficient conditions for stable action selection under changes in relations, candidate actions, and effect estimates. Among methods that receive no explicit capability descriptors at execution, RAEV achieves the highest mean zero-shot score in 21 of 24 scenarios across Hallway, Cooperative Navigation, and SMAX. The project page is available at https://lianghj427.github.io/RAEV-Project/",
+      "authors": [
+        "Hongjian Liang",
+        "Qiyu Liu",
+        "Zihong Gao",
+        "Lei Hao",
+        "Liangjun Ke"
+      ],
+      "published": "2026-12-30T11:24:16Z",
+      "updated": "2026-12-30T11:24:16Z",
+      "categories": [
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.48261v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.50113v1",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "summary": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p &lt; 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.",
+      "authors": [
+        "Samed Saka"
+      ],
+      "published": "2026-12-31T09:20:17Z",
+      "updated": "2026-12-31T09:20:17Z",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.50113v1.pdf",
+      "category": "ml-theory"
+    },
+    {
+      "id": "2612.49102v1",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a shared linear subspace. First, relative to own history, reading all three answers brings states substantially closer and sharply reduces variance outside the shared subspace, largely because agents share more linear directions (with a smaller drop remaining when subspace dimension is held fixed). Second, alignment requires neither longer contexts nor changing answers: one shared answer of similar length aligns states even more strongly, and states still move closer when all final answers already agree. Third, sparse-dictionary features labeled private do not consistently follow these shifts, vary with initialization and threshold, and affect all three agents nearly equally; on synthetic data, even dictionaries that accurately recover ground-truth factors mislabel most of them under an absolute threshold yet label all of them correctly under a relative rule. A private label alone therefore does not show that a feature carries agent-specific information.",
+      "authors": [
+        "Weibo Li",
+        "Xiyang Hu"
+      ],
+      "published": "2026-12-30T18:47:00Z",
+      "updated": "2026-12-30T18:47:00Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.49102v1.pdf",
+      "category": "multimodal"
+    },
+    {
+      "id": "2612.49497v1",
+      "title": "Protocol and Agreement State for Multi-Agent LLM Conflict Resolution",
+      "summary": "Negotiations between language agents can lead to prolonged disagreement loops that waste tokens, energy, and carbon, while already agreed-to issues may get lost due to the limited context window. This paper proposes two complementary solutions: a conflict resolution protocol that agents must follow when they disagree, and a shared agreement state that tracks open and resolved issues; when no open issues remain, the debate is resolved. We evaluate them on eleven product planning scenarios where three GPT-5.4-nano agents must reach consensus under budget and timeline constraints. The protocol alone proves insufficient for convergence, while the full system resolves 104/104 negotiations that entered disagreement, reducing token usage by roughly 77% relative to the baseline along with estimated cost, carbon emissions, and completion time while achieving the highest plan quality in a blinded LLM-as-judge evaluation.",
+      "authors": [
+        "Wissam Merhi",
+        "Aki Härmä"
+      ],
+      "published": "2026-12-30T23:50:02Z",
+      "updated": "2026-12-30T23:50:02Z",
+      "categories": [
+        "cs.MA"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.49497v1.pdf",
+      "category": "other"
+    },
+    {
+      "id": "2612.50123v1",
+      "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+      "summary": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+      "authors": [
+        "Chuang Zhang",
+        "Yihao Wei",
+        "Zhiming Ma",
+        "Henan Wang",
+        "Junyi Liu"
+      ],
+      "published": "2026-12-31T09:30:22Z",
+      "updated": "2026-12-31T09:30:22Z",
+      "categories": [
+        "cs.CL"
+      ],
+      "pdfUrl": "http://arxiv.org/pdf/2612.50123v1.pdf",
+      "category": "multimodal"
+    }
+  ],
+  "ids": [
+    "2612.48261v1",
+    "2612.50113v1",
+    "2612.49102v1",
+    "2612.49497v1",
+    "2612.50123v1"
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit - arXiv 2612.50218 论文总结">
+    <title>$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.50218<br><strong>分类:</strong> cs.LG, cond-mat.dis-nn, cs.AI, cs.NE, stat.ML<br><strong>发布时间:</strong> 2026-12-31</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Tansheng Zhu, Jian Li</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.50218">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.50218">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>The maximal update parametrization ($μ$P) enables hyperparameter transfer from smaller to wider neural networks (Yang &amp; Hu, 2021; Yang et al., 2021). It scales initial weights and learning rates with width to control signal propagation both at initialization and during training. In Transformers, however, the original $μ$P formulation uses the attention multiplier $1/n$---i.e., $q^{\mathsf{T}}k/n$, where $n$ is the head dimension---rather than the standard multiplier $1/\sqrt{n}$ (Vaswani et al., 2017) to keep attention logits bounded. For single-layer attention trained by SGD, we show that the criteria used to derive $μ$P uniquely select $1/n$, whereas under the same stability criterion, $1/\sqrt{n}$ scaling forces changes in the input representation to vanish as $n$ grows. To extend $μ$P beyond $1/n$ scaling, we propose the generalized Maximal Feature Learning Principle (generalized $μ$-Principle), which relaxes the requirements on query and key scales and on the contributions of weight updates to attention logits. The resulting $μ$-attention parametrization ($μ$AP) covers all multipliers $n^{-γ}$ with $0\leγ\le1$ and recovers $μ$P at $γ=1$. At $γ=1/2$, $μ$AP enables maximal feature learning as in $μ$P by reducing the scale of queries and keys. The generalized $μ$-Principle also recovers $μ$P for deep MLPs and gives sufficient scaling conditions for deep Transformers. We conduct extensive synthetic experiments to support these theoretical findings.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器学习</code> <code>理论</code> <code>优化</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.50218" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps - arXiv 2612.50211 论文总结">
+    <title>Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.50211<br><strong>分类:</strong> cs.CR, cs.CL<br><strong>发布时间:</strong> 2026-12-31</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Chao Pan</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.50211">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.50211">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>Large Reasoning Models (LRMs) solve complex problems through extended chains of thought. However, variable-length decoding exposes serving systems to Reasoning Denial-of-Service (Reasoning-DoS) attacks, where prompt-only inputs inflate token usage and stall concurrent batches. Existing mitigations span six paradigms, including early-exit monitors, pre-reasoning routing and prompt auditing, external trajectory auditors, activation steering, length-aware alignment, and deterministic thinking budgets. Yet it remains unclear what heuristic monitors add once a deterministic cap is in place, or why standalone alternatives break down under attack. Across three open-weight LRMs from two model families, we establish a Backstop-First design principle: first bound worst-case per-request output with a deterministic thinking cap and a dedicated answer reserve, then add lightweight heuristic monitors inside the cap strictly for efficiency. Under static and adaptive attacks, standalone monitors still permit severe full-budget exhaustion. By contrast, deterministic capping guarantees zero full-budget exhaustion by construction, cuts zero-probe static-batch latency by up to 2.13x over full-budget closure, and preserves strong benign utility while trading attacked accuracy on hard decoding prompts for bounded cost. Inside the cap, lexical and consensus monitors save tokens with no detected accuracy loss, whereas reflection-based halting degrades benign accuracy and a two-zone rebound plugin curbs sub-cap decoys on susceptible models. Finally, targeted cross-paradigm diagnostics isolate four empirical failure modes of evaluated standalone defenses, and multi-horizon ablations yield practical deployment defaults.</p>
+<h2>🏷️ 标签</h2>
+<p><code>多模态</code> <code>视觉语言</code> <code>VLM</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.50211" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
