@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting - arXiv 2612.51075 论文总结">
+    <title>CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting | arXiv AI 论文每日精选</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📚 arXiv AI 论文每日精选</h1>
+            <p class="subtitle">精选 AI/ML 前沿论文，深度解读，助你把握研究动态</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">🏠 首页</a></li>
+            <li><a href="../daily/2026-02-28.html">📅 每日总结</a></li>
+            <li><a href="#categories">🏷️ 分类浏览</a></li>
+            <li><a href="https://github.com" target="_blank">💻 GitHub</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="paper-content">
+            <h1>CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting</h1>
+<blockquote>
+<p><strong>arXiv ID:</strong> 2612.51075<br><strong>分类:</strong> cs.GR, cs.CV<br><strong>发布时间:</strong> 2026-12-31</p>
+</blockquote>
+<h2>📄 论文信息</h2>
+<ul>
+<li><strong>作者:</strong> Cosmin Bararu</li>
+<li><strong>PDF:</strong> <a href="https://arxiv.org/pdf/2612.51075">下载</a></li>
+<li><strong>arXiv 链接:</strong> <a href="https://arxiv.org/abs/2612.51075">查看</a></li>
+</ul>
+<h2>📝 摘要</h2>
+<p>CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT&#39;s 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately.</p>
+<h2>🏷️ 标签</h2>
+<p><code>机器人</code> <code>控制</code> <code>具身智能</code></p>
+<hr>
+<p><strong>注意：</strong> 本总结基于 arXiv 原始摘要。AI 深度解读正在生成中...</p>
+
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;">
+            <a href="../index.html" class="btn btn-secondary">← 返回首页</a>
+            <a href="https://arxiv.org/abs/2612.51075" class="btn" target="_blank">📄 查看 arXiv 原文</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 arXiv AI 论文每日精选 | 数据来源：<a href="https://arxiv.org" target="_blank">arXiv.org</a></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
